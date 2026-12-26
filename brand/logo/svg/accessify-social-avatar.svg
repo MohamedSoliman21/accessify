@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Accessify Social Media Avatar">
+  <title>Accessify Social Media Avatar</title>
+  <rect width="512" height="512" fill="#0B1012"/>
+  <line x1="64" y1="0" x2="64" y2="512" stroke="#162226" stroke-width="1.5"/>
+  <line x1="448" y1="0" x2="448" y2="512" stroke="#162226" stroke-width="1.5"/>
+  <line x1="0" y1="64" x2="512" y2="64" stroke="#162226" stroke-width="1.5"/>
+  <line x1="0" y1="448" x2="512" y2="448" stroke="#162226" stroke-width="1.5"/>
+  <path d="M56 64H72M64 56V72" stroke="#F6B847" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M440 448H456M448 440V456" stroke="#F6B847" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <g transform="translate(104, 104) scale(4.75)">
+    <path id="arch-legs" d="M27.4 23.4C28.2 21.6 30 20.5 32 20.5C34 20.5 35.8 21.6 36.6 23.4L52.6 53.5C53.5 55.3 52.2 57.5 50.2 57.5H43.4C41.9 57.5 40.6 56.6 40 55.2L32 37.6L24 55.2C23.4 56.6 22.1 57.5 20.6 57.5H13.8C11.8 57.5 10.5 55.3 11.4 53.5L27.4 23.4Z" fill="#F2F7F6"/>
+    <path id="embrace-arc" d="M8.55 28.54C6.88 27.47 6.39 25.25 7.46 23.58C8.53 21.91 10.75 21.42 12.42 22.49C18.57 26.43 25.09 28.2 32 28.2C38.91 28.2 45.43 26.43 51.58 22.49C53.25 21.42 55.47 21.91 56.54 23.58C57.61 25.25 57.12 27.47 55.45 28.54C48.17 33.21 40.31 35.4 32 35.4C23.69 35.4 15.83 33.21 8.55 28.54Z" fill="#30DFCF"/>
+    <circle id="human-node" cx="32" cy="11.5" r="6.2" fill="#30DFCF"/>
+  </g>
+</svg>

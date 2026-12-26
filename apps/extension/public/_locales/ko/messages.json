@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Accessify — 모두를 위한 웹 접근성",
+    "description": "Extension full name"
+  },
+  "extShortName": {
+    "message": "Accessify",
+    "description": "Extension short name"
+  },
+  "extDescription": {
+    "message": "로컬 우선 개인정보 보호 웹 접근성 도우미: 안전한 복원 가능 개선, 시각·읽기 도구, 키보드 지원 및 WCAG 2.2 스캔을 제공합니다.",
+    "description": "Extension description"
+  },
+  "cmdToggleToolbar": {
+    "message": "Accessify 플로팅 접근성 도구 모음 전환"
+  },
+  "cmdToggleExtension": {
+    "message": "현재 웹사이트에서 Accessify 활성화 또는 비활성화"
+  },
+  "cmdRunScan": {
+    "message": "현재 페이지에서 접근성 스캔 실행"
+  },
+  "cmdToggleTts": {
+    "message": "텍스트 음성 읽기 시작 또는 중지"
+  }
+}

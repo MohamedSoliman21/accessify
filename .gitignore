@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build & extension outputs
+.output/
+.wxt/
+dist/
+*.tsbuildinfo
+*.crx
+*.xpi
+
+# Caches & logs
+.turbo/
+.cache/
+.eslintcache
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Test & coverage artifacts
+coverage/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Editor & OS files
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini

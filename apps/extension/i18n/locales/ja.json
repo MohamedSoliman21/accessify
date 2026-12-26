@@ -1,0 +1,723 @@
+{
+  "common": {
+    "appName": "Accessify",
+    "tagline": "ユニバーサル Web アクセシビリティ",
+    "language": "言語",
+    "back": "戻る",
+    "continue": "次へ",
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "save": "保存",
+    "edit": "編集",
+    "delete": "削除",
+    "remove": "削除",
+    "enable": "有効化",
+    "disable": "無効化",
+    "enabled": "有効",
+    "disabled": "無効",
+    "paused": "一時停止",
+    "active": "有効",
+    "on": "オン",
+    "off": "オフ",
+    "default": "デフォルト",
+    "loading": "ローカルのアクセシビリティ設定を読み込み中…",
+    "loadingShort": "設定を読み込み中…",
+    "skipToMain": "メインコンテンツへスキップ"
+  },
+  "themes": {
+    "default": "サイトのデフォルト",
+    "high-contrast": "ハイコントラスト",
+    "dark": "ダークモード",
+    "light": "ライトモード",
+    "system": "システムテーマ",
+    "followSystem": "システムテーマに従う",
+    "sepia": "ウォームセピア（低グレア）",
+    "warm-dark": "ソフトウォームダーク"
+  },
+  "fonts": {
+    "default": "サイトのデフォルト",
+    "system-sans": "標準サンセリフ体",
+    "atkinson": "Atkinson Hyperlegible（Verdana 代替）",
+    "lexend": "Lexend（Segoe UI 代替）",
+    "verdana": "Verdana",
+    "georgia": "Georgia セリフ体",
+    "opendyslexic": "OpenDyslexic（インストール済み時、代替あり）"
+  },
+  "colorFilters": {
+    "none": "なし",
+    "protanopia": "1型色覚補助（赤弱）",
+    "deuteranopia": "2型色覚補助（緑弱）",
+    "tritanopia": "3型色覚補助（青黄）"
+  },
+  "positions": {
+    "bottom-right": "右下",
+    "bottom-left": "左下",
+    "top-right": "右上",
+    "top-left": "左上"
+  },
+  "profiles": {
+    "badges": {
+      "builtIn": "標準",
+      "custom": "カスタム",
+      "active": "使用中"
+    },
+    "actions": {
+      "apply": "プリセットを適用",
+      "reapply": "再適用",
+      "resetDefault": "初期値に戻す",
+      "exportJson": "JSONを書き出す"
+    },
+    "builtIn": {
+      "general": {
+        "name": "標準",
+        "description": "見やすいキーボードフォーカス、スキップリンク、安全な自動修復を備えた日常向けプリセット。"
+      },
+      "low-vision": {
+        "name": "ロービジョン",
+        "description": "大きめの文字、ハイコントラスト配色、リンクとボタンの強調、明確なフォーカス枠、大型カーソル。"
+      },
+      "reading": {
+        "name": "読書モード向け",
+        "description": "快適な文字サイズ、広めの行間、読みやすい行幅、リーディングルーラー、読書進捗バー。"
+      },
+      "dyslexia-friendly": {
+        "name": "ディスレクシア配慮",
+        "description": "明確な文字・単語・行間、読みやすいフォント、リーディングルーラー、落ち着いた背景。"
+      },
+      "focus": {
+        "name": "集中",
+        "description": "視覚的な気が散る要素を抑え、アニメーションを停止し、主要コンテンツと読書フォーカスを強調します。"
+      },
+      "motor-support": {
+        "name": "運動機能サポート",
+        "description": "大きめのクリック領域、要素間の余白拡大、クリック対象の強調、強化されたキーボード操作。"
+      },
+      "custom": {
+        "name": "カスタム",
+        "description": "自分専用のプリセット。視覚・読書・キーボード・認知・運動の各設定を自由に組み合わせられます。"
+      }
+    }
+  },
+  "components": {
+    "dialog": {
+      "closeAria": "ダイアログを閉じる",
+      "close": "閉じる"
+    },
+    "issueCard": {
+      "wcag": "WCAG {level}",
+      "sc": "SC {criterion}",
+      "repaired": "修復済み",
+      "recommendation": "推奨対応:",
+      "document": "（ドキュメント）",
+      "manualVerification": "手動確認を推奨",
+      "severity": {
+        "critical": "重大",
+        "serious": "深刻",
+        "moderate": "中程度",
+        "minor": "軽微"
+      },
+      "repairability": {
+        "automatic": "自動",
+        "assisted": "支援",
+        "manual": "手動"
+      },
+      "highlightOnPage": "ページ上で強調表示"
+    }
+  },
+  "shortcuts": {
+    "toolbar": {
+      "title": "フローティングツールバー切替",
+      "description": "任意のウェブページでアクセシビリティツールバーを表示・非表示にします。",
+      "short": "フローティングツールバーの表示切替"
+    },
+    "site": {
+      "title": "このサイトで有効 / 一時停止",
+      "description": "他サイトに影響せず現在のサイトのみ Accessify を切り替えます。",
+      "short": "現在のサイトで Accessify を有効・無効化"
+    },
+    "scan": {
+      "title": "アクセシビリティスキャン実行",
+      "description": "現在のページで一般的な WCAG 2.2 の障壁をチェックします。",
+      "short": "現在のページで WCAG 2.2 スキャンを実行"
+    },
+    "tts": {
+      "title": "ページを読み上げ",
+      "description": "文のハイライト付きでローカル音声読み上げを開始・停止します。",
+      "short": "音声読み上げの開始・停止"
+    },
+    "main": {
+      "short": "メインコンテンツへフォーカス移動"
+    },
+    "headingsLandmarks": {
+      "short": "次の見出し / ランドマークへ移動"
+    },
+    "quickJump": {
+      "short": "クイックジャンプを開く"
+    }
+  },
+  "onboarding": {
+    "subtitle": "ユニバーサル Web アクセシビリティ初期設定",
+    "skip": "スキップ",
+    "stepProgress": "ステップ {current} / {total}: {label}",
+    "steps": {
+      "welcome": "ようこそ",
+      "profile": "プリセット",
+      "customize": "カスタマイズ",
+      "shortcuts": "ショートカット"
+    },
+    "welcome": {
+      "badge": "100% ローカル＆プライバシー重視",
+      "title": "すべてのウェブサイトを読みやすく操作しやすく",
+      "body": "Accessify は視覚・読書・認知・操作の好みに合わせてウェブページを端末内で調整します。すべての変更は非破壊でいつでも元に戻せます。",
+      "pillars": {
+        "comfort": {
+          "title": "パーソナライズされた快適さ",
+          "body": "文字サイズ、ハイコントラスト、リーディングルーラー、フォーカス枠を全体またはサイト別に設定。"
+        },
+        "repairs": {
+          "title": "安全な自動修復",
+          "body": "低コントラスト、フォーカス枠の欠落、一般的な WCAG 2.2 の課題をワンクリック復元付きで改善。"
+        },
+        "privacy": {
+          "title": "トラッキングゼロ",
+          "body": "アカウント不要、クラウド同期・テレメトリなし。すべての設定とレポートはブラウザ内に保存されます。"
+        }
+      }
+    },
+    "profile": {
+      "title": "開始プリセットを選択",
+      "body": "ご自身の閲覧スタイルに近いプリセットを選んでください。後から自由に調整・変更できます。",
+      "selected": "選択中",
+      "active": "有効なプリセット",
+      "select": "選択する"
+    },
+    "customize": {
+      "title": "基本設定を調整",
+      "body": "主要な設定を調整し、プレビューで確認できます。変更は自動保存されます。",
+      "cardTitle": "クイック設定",
+      "cardSubtitle": "サイト別に上書きしない限りすべてのサイトに適用されます。",
+      "fontSize": "文字サイズ倍率",
+      "fontSizeDesc": "読みやすさに合わせて文字サイズを拡大・縮小します。",
+      "theme": "ビジュアルテーマ",
+      "themeDesc": "ページのコントラストと配色を変更します。",
+      "toolbar": "フローティングツールバーを表示",
+      "toolbarDesc": "ウェブページ上にコンパクトなツールバーを表示します。",
+      "toolbarPos": "ツールバー位置",
+      "autoRepair": "安全な修復を自動適用",
+      "autoRepairDesc": "低コントラスト、フォーカス枠の欠落、安全な ARIA 補完を自動適用します。"
+    },
+    "preview": {
+      "label": "ライブプレビュー",
+      "heading": "サンプル記事の見出し",
+      "body": "見やすいタイポグラフィと明瞭なコントラストにより、ウェブの読書がより穏やかで快適になります。",
+      "link": "強調リンクのサンプル",
+      "activeProfile": "有効なプリセット:"
+    },
+    "ready": {
+      "title": "準備完了です！",
+      "body": "Accessify が有効になりました。任意のウェブページで以下のキーボードショートカットが使えます。",
+      "openSettings": "詳細設定を開く",
+      "finish": "完了してブラウジングを開始"
+    }
+  },
+  "popup": {
+    "enableGloballyAria": "Accessify を全体で有効化",
+    "status": {
+      "sectionAria": "現在のサイトのアクセシビリティ状態",
+      "currentWebsite": "現在のウェブサイト",
+      "checkingTab": "アクティブなタブを確認中…",
+      "disableOnSite": "このサイトで無効",
+      "enableOnSite": "このサイトで有効",
+      "improvementsApplied": "適用された改善",
+      "scanStatus": "スキャン状態",
+      "scanning": "スキャン中…",
+      "issuesCount": "{count} 件の課題",
+      "notScanned": "未スキャン",
+      "restricted": "制限ページ",
+      "criticalCount": "重大 {count}",
+      "seriousCount": "深刻 {count}",
+      "moderateCount": "中程度 {count}",
+      "viewReport": "レポートを見る",
+      "restrictedAlert": "ブラウザの内部ページは変更できません。通常のウェブサイトを開いてご利用ください。",
+      "scanPage": "ページをスキャン",
+      "resetPage": "リセット"
+    },
+    "profile": {
+      "sectionAria": "アクセシビリティプリセット",
+      "label": "使用中のアクセシビリティプリセット"
+    },
+    "quickControls": {
+      "sectionAria": "クイックアクセシビリティ操作",
+      "heading": "クイック操作",
+      "textSize": "文字サイズ",
+      "theme": "カラー・コントラストテーマ",
+      "highlightLinks": "リンクを強調",
+      "reduceAnimations": "アニメーションを減らす",
+      "readingRuler": "リーディングルーラー",
+      "autoSafeRepairs": "安全な自動修復",
+      "readAloud": "読み上げ",
+      "stopReading": "読み上げ停止",
+      "readingMode": "リーダーモード"
+    },
+    "footer": {
+      "toggleToolbar": "ツールバー切替",
+      "showToolbar": "ツールバー表示",
+      "fullSettings": "詳細設定",
+      "privacyNote": "ローカル動作 · 閲覧履歴の収集ゼロ"
+    }
+  },
+  "toolbar": {
+    "title": "Accessify ツールバー",
+    "regionAria": "Accessify アクセシビリティツールバー",
+    "openAria": "Accessify アクセシビリティツールバーを開く",
+    "disabledSuffix": "{origin}（無効）",
+    "hide": "非表示",
+    "hideAria": "ツールバーを非表示",
+    "close": "閉じる",
+    "closeAria": "ツールバーパネルを閉じる",
+    "sections": {
+      "profilePosition": "プリセットと位置",
+      "quickControls": "クイック操作",
+      "pageAccessibility": "ページのアクセシビリティ"
+    },
+    "labels": {
+      "activePreset": "使用中のプリセット",
+      "toolbarPosition": "ツールバー位置",
+      "textSize": "文字サイズ: {scale}%",
+      "repairsApplied": "{count} 件の修復を適用",
+      "lastScan": "前回スキャン: {total} 件検出（重大 {critical}、深刻 {serious}）。",
+      "assistedSuggestions": "支援提案（{count}）",
+      "reviewAppliedRepairs": "適用済みの修復を確認 ({count})"
+    },
+    "buttons": {
+      "highContrast": "ハイコントラスト",
+      "highlightLinks": "リンク強調",
+      "reduceMotion": "動きを減らす",
+      "readingRuler": "リーディングルーラー",
+      "readingMode": "リーダーモード",
+      "readAloud": "読み上げ",
+      "stopReading": "停止",
+      "scanPage": "スキャン",
+      "scanning": "スキャン中…",
+      "applySuggestion": "提案を適用",
+      "resetPage": "リセット",
+      "enableOnSite": "このサイトで有効",
+      "disableOnSite": "このサイトで無効",
+      "fullSettings": "詳細設定",
+      "decreaseTextSize": "文字サイズを小さくする",
+      "resetTextSize": "文字サイズを 100% にリセット",
+      "increaseTextSize": "文字サイズを大きくする",
+      "undoRepair": "修復を元に戻す",
+      "quickJump": "クイックジャンプ"
+    },
+    "announcements": {
+      "scanComplete": "アクセシビリティスキャンが完了しました",
+      "appliedSuggestion": "提案を適用しました: {description}",
+      "pageReset": "このページの Accessify の変更をすべてリセットしました",
+      "repairUndone": "アクセシビリティ修復を元に戻しました"
+    }
+  },
+  "options": {
+    "sidebar": {
+      "subtitle": "アクセシビリティ設定",
+      "navAria": "Accessify 設定メニュー",
+      "setupGuide": "セットアップガイドを開く"
+    },
+    "storageError": "ストレージエラー",
+    "sections": {
+      "overview": {
+        "label": "概要",
+        "subtitle": "状態、有効なプリセット、ツールバー、ショートカット"
+      },
+      "visual": {
+        "label": "視覚アクセシビリティ",
+        "subtitle": "タイポグラフィ、余白、コントラスト、色覚フィルター、強調"
+      },
+      "reading": {
+        "label": "読書アクセシビリティ",
+        "subtitle": "音声読み上げ、リーディングルーラー、リーダーモード、進捗"
+      },
+      "keyboard": {
+        "label": "キーボード操作",
+        "subtitle": "フォーカス視認性、スキップリンク、ショートカット、構造支援"
+      },
+      "screenReader": {
+        "label": "スクリーンリーダー支援",
+        "subtitle": "アクセシブル名、ARIA 検証、ランドマーク、ライブ通知"
+      },
+      "cognitive": {
+        "label": "認知アクセシビリティ",
+        "subtitle": "気が散る要素の軽減、動きの抑制、読書フォーカス、用語解説"
+      },
+      "motor": {
+        "label": "運動機能アクセシビリティ",
+        "subtitle": "クリック領域拡大、余白、対象強調、滞留クリック"
+      },
+      "repairs": {
+        "label": "自動修復",
+        "subtitle": "保守的なルール設定、信頼度しきい値、安全な復元"
+      },
+      "reports": {
+        "label": "アクセシビリティレポート",
+        "subtitle": "WCAG 2.2 スキャン結果、フィルタ、出力、手動チェックリスト"
+      },
+      "profiles": {
+        "label": "プリセット",
+        "subtitle": "標準およびカスタムアクセシビリティプリセット"
+      },
+      "exceptions": {
+        "label": "サイト例外",
+        "subtitle": "オリジン別の有効設定とサイト専用プリセット"
+      },
+      "privacy": {
+        "label": "プライバシーと設定",
+        "subtitle": "ローカル優先ポリシー、エクスポート／インポート、データ管理"
+      }
+    },
+    "overview": {
+      "statusCard": "状態",
+      "activePresetLabel": "有効なプリセット:",
+      "savedReportsCard": "保存済みレポート",
+      "viewReportsLink": "レポートを表示",
+      "overridesCard": "サイト個別設定",
+      "manageExceptionsLink": "サイト例外を管理",
+      "coreControlsTitle": "基本コントロール",
+      "coreControlsDesc": "Accessify の全体設定、プリセット切替、フローティングツールバーを管理します。",
+      "enableGlobally": "Accessify を全体で有効にする",
+      "enableGloballyDesc": "対象ウェブサイトに設定と安全な修復を適用します。",
+      "activeProfile": "使用中のアクセシビリティプリセット",
+      "activeProfileDesc": "プリセットは使いやすさの設定であり、医療診断ではありません。",
+      "showToolbar": "フローティングツールバーを表示",
+      "showToolbarDesc": "独立した Shadow DOM ツールバーをウェブページに表示します。",
+      "toolbarPosition": "ツールバー位置",
+      "shortcutsTitle": "キーボードショートカット",
+      "shortcutsDesc": "ショートカットはブラウザの拡張機能ショートカット設定でも変更できます。"
+    },
+    "visual": {
+      "typographyTitle": "タイポグラフィと余白",
+      "typographyDesc": "コードエディタ、数式、キャンバスを崩さず読みやすさを調整します。",
+      "fontSize": "フォントサイズ倍率",
+      "fontSizeDesc": "ページの文字サイズを 80%〜200% で拡大縮小します。",
+      "fontFamily": "フォント",
+      "fontFamilyDesc": "ローカルフォントのみを使用し、外部フォント追跡スクリプトは読み込みません。",
+      "lineHeight": "行間",
+      "letterSpacing": "文字間隔",
+      "wordSpacing": "単語間隔",
+      "readingWidth": "本文の行幅",
+      "readingWidthDesc": "0 でサイト標準を維持、または 1 行 55〜100 文字から選択。",
+      "colorTitle": "カラー・コントラスト・色覚フィルター",
+      "colorDesc": "テーマ、グレースケール強度、色覚補正フィルターを設定します。",
+      "colorTheme": "カラーテーマ",
+      "grayscale": "グレースケール強度",
+      "colorFilter": "色覚フィルター",
+      "highlightsTitle": "強調表示と背景",
+      "highlightLinks": "リンクを強調",
+      "highlightLinksDesc": "すべてのリンクに高コントラストの下線と枠線を追加します。",
+      "highlightButtons": "ボタンを強調",
+      "highlightButtonsDesc": "クリック可能なボタンと ARIA ボタンを強調します。",
+      "focusIndicators": "フォーカス枠を表示",
+      "focusIndicatorsDesc": "キーボード操作時に視認性の高い二重フォーカス枠を表示します。",
+      "largerCursor": "大型カーソル",
+      "largerCursorDesc": "ページ内で大きく見やすいカーソルを表示します。",
+      "simplifyBackground": "背景をシンプル化",
+      "simplifyBackgroundDesc": "気が散る背景画像やぼかし効果を除去します。",
+      "resetButton": "視覚設定をリセット",
+      "paragraphSpacing": "段落の間隔 (WCAG 1.4.12)",
+      "paragraphSpacingDesc": "コードや数式を変更せずに段落・箇条書き・引用の下に余白を追加します。",
+      "forceLeftAlign": "両端揃えを解除（開始位置揃え）",
+      "forceLeftAlignDesc": "本文を読み始め側に揃え、不自然な空白を防ぎます。"
+    },
+    "reading": {
+      "defaultVoice": "ブラウザ標準の音声",
+      "ttsUnavailableTitle": "Web Speech API を利用できません",
+      "ttsUnavailableBody": "このブラウザでは Web Speech API が利用できません。リーディングルーラー、リーダーモード、文字設定は引き続き利用できます。",
+      "ttsTitle": "テキスト読み上げ（Web Speech API）",
+      "ttsDesc": "選択テキストや本文をブラウザの音声合成でローカル再生します。",
+      "ttsEnable": "読み上げコントロールを有効化",
+      "speechSpeed": "読み上げ速度",
+      "preferredVoice": "使用する音声",
+      "highlightSentence": "現在の文をハイライト",
+      "highlightParagraph": "現在の段落をハイライト",
+      "rulerSectionTitle": "リーディングルーラー・リーダーモード・進捗",
+      "readingRuler": "リーディングルーラー",
+      "readingRulerDesc": "カーソルやフォーカスに追従する半透明の水平ガイドを表示します。",
+      "rulerHeight": "ルーラーの高さ",
+      "rulerOpacity": "ルーラーの不透明度",
+      "readingProgress": "読書進捗バー",
+      "readingProgressDesc": "ページ上部にスクロール進捗バーを表示します。",
+      "autoReadingMode": "リーダーモードを自動で開く",
+      "autoReadingModeDesc": "いつでもワンクリックで元のページへ戻れます。",
+      "lineWidth": "リーダーモードの行幅",
+      "ttsClickToRead": "段落クリックで読み上げ",
+      "ttsClickToReadDesc": "段落や見出しをクリックするとその位置から読み上げます（リンク・ボタン・フォームは除外）。",
+      "rulerMode": "リーディングガイド形式",
+      "rulerModeDesc": "ハイライト帯または周囲を暗くするフォーカスマスクを選択できます。",
+      "rulerModeHighlight": "ハイライト帯",
+      "rulerModeMask": "フォーカスマスク"
+    },
+    "keyboard": {
+      "title": "キーボード操作とフォーカス支援",
+      "desc": "サイトの既存キーボード操作を保ちながら、フォーカス視認性とランドマーク移動を強化します。",
+      "enhancedFocus": "強化フォーカス枠",
+      "enhancedFocusDesc": "フォーカス中の要素に高コントラストな二重枠を表示します。",
+      "skipToMain": "メインコンテンツへのスキップリンク",
+      "skipToMainDesc": "サイトにスキップリンクがない場合に自動で追加します。",
+      "highlightFocusable": "フォーカス可能要素を強調",
+      "highlightFocusableDesc": "キーボードで操作可能な要素に枠線を表示します。",
+      "shortcuts": "ページ内ランドマーク・見出しショートカット",
+      "shortcutsDesc": "Alt+Shift+M（本文）、Alt+Shift+H（次の見出し）、Alt+Shift+L（次のランドマーク）。入力中は動作しません。",
+      "improveStructure": "構造が不十分な操作要素を改善",
+      "improveStructureDesc": "フォーカス不能な明示的 ARIA インタラクティブ要素のみに tabindex='0' と Enter/Space 操作を追加します。",
+      "focusNotObscured": "フォーカス要素を隠さない (SC 2.4.11)",
+      "focusNotObscuredDesc": "固定ヘッダーやフッターに隠れないようスクロール位置を補正します。",
+      "customShortcutsTitle": "ページ内ナビゲーションショートカット設定",
+      "customShortcutsDesc": "欄をクリックして修飾キー（Alt/Ctrl/Meta）+ キーを押します。Escapeでキャンセルします。",
+      "resetShortcuts": "初期値に戻す",
+      "shortcutJumpMain": "メインコンテンツへ移動",
+      "shortcutNextHeading": "次の見出し",
+      "shortcutNextLandmark": "次のランドマーク",
+      "shortcutQuickJump": "クイックジャンプを開く",
+      "shortcutConflict": "競合",
+      "shortcutPressKeys": "キーを入力…"
+    },
+    "screenReader": {
+      "policyTitle": "保守的なアクセシブル名ポリシー",
+      "policyBody": "Accessify は既存の有効な名前を上書きせず、ファイル名から代替テキストを捏造しません。人の判断が必要な障壁は手動確認として記録します。",
+      "title": "スクリーンリーダー検出と支援",
+      "liveAnnouncements": "ライブリージョン通知",
+      "liveAnnouncementsDesc": "NVDA、VoiceOver、ナレーターへツールバーやスキャン操作を通知します。",
+      "safeAria": "安全なメインランドマーク補完",
+      "safeAriaDesc": "未設定かつ明確な単一の主要コンテナがある場合のみ role='main' を付与します。",
+      "detectMissingAlt": "代替テキストのない画像を検出",
+      "detectEmptyButtons": "空のボタンを検出",
+      "detectUnlabeledControls": "ラベルのないフォーム要素を検出",
+      "detectHeadingIssues": "見出し階層の課題を検出",
+      "detectMissingLang": "ドキュメント言語の欠落を検出",
+      "detectMissingLandmarks": "ランドマーク欠落を検出",
+      "detectAriaIssues": "無効な ARIA 使用を検出",
+      "verbosity": "読み上げ詳細度",
+      "verbosityDesc": "ライブリージョンへの案内量を調整します。",
+      "verbosityMinimal": "最小限（重要通知のみ）",
+      "verbosityStandard": "標準（バランス）",
+      "verbosityDetailed": "詳細（完全な情報）",
+      "accNameInspector": "アクセシブル名インスペクター",
+      "accNameInspectorDesc": "フォーカスまたはホバー中要素の AccName 算出手順を表示します（Escで非表示）。"
+    },
+    "cognitive": {
+      "policyTitle": "元のコンテンツを常に保持",
+      "policyBody": "法的・金融・医療などの重要情報を無断で書き換えることはありません。リーダービューと用語解説は原文と併用でき、すぐ戻せます。",
+      "title": "認知・集中アクセシビリティ",
+      "reduceAnimations": "アニメーションと動きを減らす",
+      "reduceAnimationsDesc": "CSS アニメーションとスムーズスクロールを一時停止します。",
+      "reduceDistractions": "視覚的な気が散る要素を軽減",
+      "reduceDistractionsDesc": "サイドバーや宣伝領域を目立たなくし、ホバー・フォーカス時に表示します。",
+      "hideDecorative": "装飾的な非セマンティック要素を隠す",
+      "highlightImportant": "重要なコンテンツを強調",
+      "highlightImportantDesc": "本文内の主要見出しや引用を目立たせます。",
+      "readingFocus": "読書フォーカスモード",
+      "readingFocusDesc": "注目中の段落以外をやさしく薄暗くします。",
+      "breakLongText": "長文を読みやすく区切る",
+      "breakLongTextDesc": "長い段落の間に余白と控えめな区切り線を追加します。",
+      "terminologyHelper": "ローカル簡易用語解説",
+      "terminologyHelperDesc": "リーダーモード内で専門用語のわかりやすい説明をオフライン表示します。",
+      "simplifiedReading": "簡易リーダーモードをデフォルトにする"
+    },
+    "motor": {
+      "limitationsTitle": "ブラウザと OS の制限事項",
+      "limitationsBody": "拡張機能はページ内のクリック領域拡大、余白追加、対象強調、滞留クリックを行えますが、OS のポインタ速度やクロスオリジン iframe は制御できません。",
+      "title": "運動・ポインタ支援",
+      "largerTargets": "操作ターゲットを拡大",
+      "largerTargetsDesc": "ボタン、リンク、フォーム部品の最小クリックサイズを拡大します。",
+      "minTargetSize": "最小ターゲットサイズ",
+      "increasedSpacing": "要素間の余白を広げる",
+      "increasedSpacingDesc": "隣接する操作要素の間に余白を追加します。",
+      "clickHighlight": "クリック対象を強調",
+      "clickHighlightDesc": "ホバー中の要素に明確な破線枠を表示します。",
+      "dwellClick": "滞留クリック支援",
+      "dwellClickDesc": "操作要素の上で一定時間カーソルを止めると自動でクリックします。",
+      "dwellDelay": "滞留クリック遅延",
+      "pointerAssistance": "ポインタホバー支援",
+      "extendedTiming": "操作時間延長のヒント",
+      "extendedTimingDesc": "ページが許可する範囲で一時通知をアクセスしやすく保ちます。"
+    },
+    "repairs": {
+      "ownershipTitle": "安全・検証済み・復元可能な修復管理",
+      "ownershipBody": "すべての自動修復は元の DOM 状態を記録し適用直後に検証します。検証に失敗した場合は自動で復元し、サイト側の後続変更は上書きしません。",
+      "policyTitle": "修復エンジンポリシー",
+      "enableEngine": "自動修復エンジンを有効化",
+      "enableEngineDesc": "MutationObserver により動的 DOM 変更を段階的に検査します。",
+      "autoApply": "高信頼度の安全な修復を自動適用",
+      "autoApplyDesc": "無効時は自動候補も手動承認待ちになります。",
+      "showAssisted": "ツールバーに支援提案を表示",
+      "showAssistedDesc": "明示的な承認が必要な中信頼度の改善案を表示します。",
+      "minConfidence": "自動修復の最小信頼度",
+      "minConfidenceDesc": "このスコア以上の安全な修復のみ自動適用します。",
+      "rulesTitle": "個別修復ルール（標準 11 ルール）",
+      "rulesDesc": "各ルールを個別に有効・無効化できます。",
+      "wcagBadge": "WCAG {wcag}",
+      "rules": {
+        "missing-image-alt": {
+          "name": "画像の代替テキスト欠落",
+          "summary": "明確な装飾アイコンに alt=\"\" を設定し、内容画像は手動設定対象として記録します。"
+        },
+        "empty-button": {
+          "name": "空ボタンの検出",
+          "summary": "明確なツールチップやアイコン情報がある場合のみ aria-label を追加します。"
+        },
+        "missing-form-label": {
+          "name": "フォームラベル欠落",
+          "summary": "既存ラベルがない場合のみプレースホルダや近接テキストから慎重に補完します。"
+        },
+        "low-contrast": {
+          "name": "テキストの低コントラスト",
+          "summary": "単色背景上で色相を保ちつつ WCAG AA を満たす最小限の文字色補正を行います。"
+        },
+        "missing-focus-indicator": {
+          "name": "フォーカス枠の欠落",
+          "summary": "outline が消された操作要素に復元可能な高視認フォーカス枠を補います。"
+        },
+        "inadequate-text-size": {
+          "name": "小さすぎる文字の補正",
+          "summary": "コードや数式を除き 12px 未満の本文を 14px へ補正します。"
+        },
+        "missing-document-lang": {
+          "name": "ドキュメント言語の欠落",
+          "summary": "明示的メタデータから <html lang> を設定、または支援モードで提案します。"
+        },
+        "heading-hierarchy": {
+          "name": "見出し階層の検出",
+          "summary": "HTML タグを改変せず <h1> 欠落や階層スキップを検出します。"
+        },
+        "unclear-interactive-element": {
+          "name": "操作要素のキーボード対応",
+          "summary": "キーボード不可の明示的 ARIA 操作要素に tabindex=\"0\" と Enter/Space を補います。"
+        },
+        "reduced-motion": {
+          "name": "動きの軽減",
+          "summary": "無限 CSS アニメーションや <marquee> を復元可能な形で停止します。"
+        },
+        "target-size-minimum": {
+          "name": "最小ターゲットサイズ（支援）",
+          "summary": "24×24px未満の独立コントロールに任意の余白拡大を提案します（文内リンクは除外）。"
+        }
+      }
+    },
+    "reports": {
+      "disclaimerTitle": "自動スキャンの範囲と WCAG 免責事項",
+      "disclaimerBody": "自動チェックは WCAG 2.2 に沿った一般的な障壁を検出しますが、すべての人的要件を検証できるものではなく公式認証ではありません。手動確認も重要です。",
+      "emptyTitle": "スキャンレポートはまだありません",
+      "emptyBody": "任意のサイトでポップアップまたはツールバーから「ページをスキャン」を実行すると、ローカルに axe-core + WCAG 2.2 レポートが保存されます。",
+      "storedTitle": "保存済みローカルレポート（{count}）",
+      "storedDesc": "サイトを選択して検出課題と手動チェック項目を確認します。",
+      "exportJson": "JSON を出力",
+      "exportMarkdown": "Markdown を出力",
+      "clearReports": "レポートを削除",
+      "scannedOrigin": "スキャン対象オリジン",
+      "originOption": "{origin}（{count} 件）",
+      "filterSeverity": "深刻度で絞り込み",
+      "allSeverities": "すべての深刻度",
+      "filterRepairability": "修復分類で絞り込み",
+      "allCategories": "すべての分類",
+      "totalDetected": "合計検出数",
+      "appliedRepairs": "適用済み修復",
+      "unresolved": "未解決",
+      "scanDuration": "スキャン時間",
+      "boundariesTitle": "検出された検査制限",
+      "detectedIssuesAria": "検出されたアクセシビリティ課題",
+      "detectedIssuesTitle": "検出された課題（{count}）",
+      "noMatchingIssues": "条件に一致する課題はありません。",
+      "manualChecklistTitle": "手動検証チェックリスト",
+      "manualChecklistDesc": "WCAG 2.2 の十分な評価のために自動スキャンと併せて確認すべき項目です。",
+      "needsReview": "要確認",
+      "passedChecks": "合格したチェック",
+      "clearConfirmTitle": "保存済みのスキャンレポートをすべて削除しますか？",
+      "clearConfirmBody": "このブラウザにローカル保存されたすべてのアクセシビリティレポートを削除します。設定とプロファイルは保持されます。",
+      "tabsAria": "レポート分類タブ",
+      "tabViolations": "確定した違反 ({count})",
+      "tabNeedsReview": "確認が必要 ({count})",
+      "tabManual": "手動チェックリスト ({count})",
+      "noNeedsReview": "このスキャンで追加確認が必要な項目はありません。",
+      "highlightSuccess": "開いているタブで要素「{selector}」を強調表示しました。",
+      "highlightNotFound": "このオリジンの開いているタブで要素が見つかりませんでした。"
+    },
+    "profiles": {
+      "intro": "プリセットは使いやすさの設定です（医療診断ではありません）。現在の設定を保存したり、標準プリセットを調整できます。",
+      "createButton": "カスタムプリセット作成",
+      "editDialogTitle": "プリセット編集: {name}",
+      "createDialogTitle": "カスタムプリセット作成",
+      "dialogDesc": "名前、説明、保存する設定スナップショットを編集します。",
+      "nameLabel": "プリセット名",
+      "namePlaceholder": "例: 夜間リーディング",
+      "descLabel": "説明",
+      "descPlaceholder": "このプリセットを使う場面を入力…",
+      "defaultCustomDesc": "現在の設定から保存されたカスタムプリセット。",
+      "overwriteSwitch": "現在の有効な設定でこのプリセットを上書きする",
+      "saveButton": "プリセットを保存",
+      "nameRequired": "プリセット名は必須です。",
+      "saveFailed": "プリセットを保存できませんでした。",
+      "importButton": "プロファイルJSONを読み込む",
+      "exportedSingleMsg": "プロファイル「{name}」を書き出しました（サイトオリジンは含まれません）。",
+      "importedSingleMsg": "カスタムプロファイル「{name}」を読み込みました。",
+      "importFailed": "プロファイルJSONの読み込みに失敗しました。"
+    },
+    "exceptions": {
+      "privacyTitle": "プライバシー保護のためオリジンのみ保存",
+      "privacyBody": "サイト設定はオリジン単位（例: https://example.com）でのみ保存され、パスやクエリ文字列は自動削除されます。",
+      "addTitle": "サイト例外または専用プリセットを追加",
+      "originLabel": "サイトオリジン",
+      "originPlaceholder": "https://example.com",
+      "originInvalid": "有効なドメインまたはオリジンを入力してください（例: https://example.com）。",
+      "siteProfileLabel": "サイト専用プリセット（任意）",
+      "useGlobalProfile": "全体の有効プリセットを使用",
+      "enableOnSite": "このサイトで Accessify を有効にする",
+      "enableOnSiteDesc": "オフにするとこのオリジンで Accessify を完全に無効化します。",
+      "saveRule": "サイトルールを保存",
+      "configuredTitle": "設定済みのサイト例外（{count}）",
+      "empty": "サイト個別の例外はありません。全体設定がすべての対象サイトに適用されています。",
+      "profileBadge": "プリセット: {name}",
+      "disabledRulesBadge": "{count} 件のルールを無効化",
+      "disabledRulesSummary": "このサイトで無効化する修復ルール ({count})"
+    },
+    "privacy": {
+      "languageTitle": "表示言語",
+      "languageDesc": "ポップアップ、設定、ガイド、フローティングツールバーの表示言語を選択します。",
+      "guaranteesTitle": "プライバシー・バイ・デザイン保証",
+      "guaranteesDesc": "Accessify はアカウントや外部サーバー不要で 100% ローカル動作します。",
+      "bullet1": "閲覧履歴の収集・分析・テレメトリは一切ありません。",
+      "bullet2": "ページ内容やフォーム入力値が外部送信されることはありません。",
+      "bullet3": "サイト設定はオリジンのみ保存（パス・クエリ・トークンは保存しません）。",
+      "bullet4": "権限は最小権限の原則に従います：storage と activeTab のみ。",
+      "bullet5": "設定スキーマバージョン: v{version}。",
+      "reportStorageTitle": "ローカルレポート保存",
+      "storeLocally": "スキャンレポートをローカルに保存",
+      "storeLocallyDesc": "最近のスキャン結果を端末内に保存してレポート画面で確認できます。",
+      "maxReports": "最大保存レポート数",
+      "sitesCount": "{count} サイト",
+      "backupTitle": "バックアップ・復元・リセット",
+      "exportJson": "設定を JSON エクスポート",
+      "importJson": "設定を JSON インポート",
+      "resetDefaults": "設定を初期値に戻す",
+      "deleteAllData": "すべてのローカルデータを削除",
+      "exportedMsg": "設定 JSON をエクスポートしました（設定とオリジンルールのみ）。",
+      "importedMsg": "設定をインポートしました（プリセット {profilesCount} 件、サイト設定 {sitesCount} 件）。",
+      "invalidImport": "無効なインポートファイル: {reason}",
+      "invalidImportGeneric": "無効なインポートファイルです。",
+      "resetMsg": "すべての設定を初期値に戻しました。",
+      "clearedMsg": "すべてのローカル設定・カスタムプリセット・例外・レポートを削除しました。",
+      "confirmResetTitle": "すべての設定を初期値に戻しますか？",
+      "confirmResetBody": "視覚・読書・キーボード・修復設定が初期値に戻ります。保存済みプロファイルとサイト別ルールは維持されます。",
+      "confirmDeleteTitle": "すべてのローカル Accessify データを削除しますか？",
+      "confirmDeleteBody": "このブラウザからすべての設定、カスタムプロファイル、サイト例外、ローカルスキャンレポートを完全に削除します。",
+      "importTooLarge": "インポートファイルが大きすぎます（最大 1 MB）。",
+      "inspectorTitle": "ローカルデータ・権限インスペクター",
+      "inspectorDesc": "端末内の保存容量と付与されているブラウザ権限を確認できます。",
+      "inspectorRefresh": "更新",
+      "storageBytes": "ローカル使用容量",
+      "storedRecords": "保存済みデータ",
+      "storedRecordsValue": "プロファイル {profiles} · サイト {sites} · レポート {reports}",
+      "historyEntries": "保存された閲覧履歴",
+      "grantedPermissions": "付与された権限",
+      "permissionsExplainer": "Accessifyは「storage」（ローカル設定保存）と「activeTab」（操作時のみ解析）のみを使用します。外部通信や追跡は一切ありません。"
+    }
+  }
+}

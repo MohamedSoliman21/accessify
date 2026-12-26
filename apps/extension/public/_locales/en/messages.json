@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Accessify — Universal Web Accessibility",
+    "description": "Extension full name"
+  },
+  "extShortName": {
+    "message": "Accessify",
+    "description": "Extension short name"
+  },
+  "extDescription": {
+    "message": "Local-first, privacy-respecting web accessibility assistant with safe reversible improvements, visual & reading tools, keyboard helpers, and WCAG 2.2 scanning.",
+    "description": "Extension description"
+  },
+  "cmdToggleToolbar": {
+    "message": "Toggle the Accessify floating accessibility toolbar"
+  },
+  "cmdToggleExtension": {
+    "message": "Enable or disable Accessify on the current website"
+  },
+  "cmdRunScan": {
+    "message": "Run an accessibility scan on the current page"
+  },
+  "cmdToggleTts": {
+    "message": "Start or stop text-to-speech reading"
+  }
+}

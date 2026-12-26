@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Accessify — 通用网页无障碍助手",
+    "description": "Extension full name"
+  },
+  "extShortName": {
+    "message": "Accessify",
+    "description": "Extension short name"
+  },
+  "extDescription": {
+    "message": "本地优先、注重隐私的网页无障碍助手，提供安全可逆的页面优化、视觉与阅读工具、键盘辅助及 WCAG 2.2 扫描。",
+    "description": "Extension description"
+  },
+  "cmdToggleToolbar": {
+    "message": "显示或隐藏 Accessify 悬浮无障碍工具栏"
+  },
+  "cmdToggleExtension": {
+    "message": "在当前网站启用或禁用 Accessify"
+  },
+  "cmdRunScan": {
+    "message": "在当前页面运行无障碍扫描"
+  },
+  "cmdToggleTts": {
+    "message": "开始或停止文本语音朗读"
+  }
+}

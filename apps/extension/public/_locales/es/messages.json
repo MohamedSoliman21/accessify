@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Accessify — Accesibilidad Web Universal",
+    "description": "Extension full name"
+  },
+  "extShortName": {
+    "message": "Accessify",
+    "description": "Extension short name"
+  },
+  "extDescription": {
+    "message": "Asistente de accesibilidad web local y privado con mejoras seguras reversibles, herramientas visuales y de lectura, ayuda de teclado y análisis WCAG 2.2.",
+    "description": "Extension description"
+  },
+  "cmdToggleToolbar": {
+    "message": "Mostrar u ocultar la barra flotante de accesibilidad de Accessify"
+  },
+  "cmdToggleExtension": {
+    "message": "Activar o pausar Accessify en el sitio web actual"
+  },
+  "cmdRunScan": {
+    "message": "Ejecutar un análisis de accesibilidad en la página actual"
+  },
+  "cmdToggleTts": {
+    "message": "Iniciar o detener la lectura en voz alta"
+  }
+}

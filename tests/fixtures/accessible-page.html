@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Accessible Baseline Page</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        color: #0f172a;
+        background-color: #ffffff;
+        line-height: 1.6;
+        padding: 24px;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible {
+        outline: 3px solid #1d4ed8;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#main-content">Skip to main content</a>
+    <header>
+      <nav aria-label="Primary navigation">
+        <a href="#main-content">Home</a>
+      </nav>
+    </header>
+    <main id="main-content">
+      <h1>Accessible Baseline Document</h1>
+      <h2>Well-Structured Section</h2>
+      <p>
+        This document follows clear contrast, semantic landmarks, proper heading order, and labeled
+        controls.
+      </p>
+      <img
+        src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+        alt="Decorative placeholder diagram"
+        width="120"
+        height="80"
+      />
+      <form>
+        <label for="search-box">Search articles</label>
+        <input id="search-box" type="search" />
+        <button type="submit">Search</button>
+      </form>
+    </main>
+  </body>
+</html>

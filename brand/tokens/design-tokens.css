@@ -1,0 +1,265 @@
+/* ==========================================================================
+ * Accessify Brand Design Tokens v2.0 — "Aperture & Obsidian"
+ * WCAG 2.2 AA/AAA Verified · CVD-Safe · Light & Dark Themes
+ * ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Brand Palette Scales */
+  --ax-brand-50: #eafaf8;
+  --ax-brand-100: #ccf3ef;
+  --ax-brand-200: #9be7e0;
+  --ax-brand-300: #5ed6cb;
+  --ax-brand-400: #2bc6b9;
+  --ax-brand-500: #109e96;
+  --ax-brand-600: #086c68;
+  --ax-brand-700: #065552;
+  --ax-brand-800: #054442;
+  --ax-brand-900: #073232;
+  --ax-brand-950: #051e1e;
+
+  /* Core Brand Roles (Light Mode) */
+  --ax-primary: #086c68; /* Aperture Teal — 6.25:1 on #FFFFFF */
+  --ax-primary-hover: #065552; /* 8.64:1 on #FFFFFF */
+  --ax-primary-active: #044341; /* 11.09:1 on #FFFFFF */
+  --ax-primary-soft: #e3f6f4; /* Primary tinted surface — 5.58:1 with --ax-primary */
+  --ax-primary-on: #ffffff; /* Text/icons on primary fill */
+
+  --ax-secondary: #173a4a; /* Mineral Petrol — 12.06:1 on #FFFFFF */
+  --ax-secondary-hover: #102a36; /* 14.87:1 on #FFFFFF */
+  --ax-secondary-soft: #e7f0f4; /* 10.43:1 with --ax-secondary */
+  --ax-secondary-on: #ffffff;
+
+  --ax-accent: #9a4f00; /* Threshold Amber (Text/Interactive) — 6.01:1 on #FFFFFF */
+  --ax-accent-hover: #7d3f00;
+  --ax-accent-fill: #ec981f; /* Signal Amber (Graphic/Badge fill w/ Obsidian Ink: 7.85:1) */
+  --ax-accent-soft: #fdf3e2; /* 5.46:1 with --ax-accent */
+  --ax-accent-on: #ffffff;
+
+  /* Backgrounds & Surfaces (Anti-glare Mineral Alabaster) */
+  --ax-bg: #f6f8f7;
+  --ax-surface: #ffffff;
+  --ax-surface-subtle: #edf2f0;
+  --ax-surface-elevated: #ffffff;
+  --ax-surface-hover: #e4ece9;
+
+  /* Text Hierarchy */
+  --ax-text-primary: #0e171a; /* Obsidian Ink — 18.16:1 on #FFFFFF, 17.02:1 on #F6F8F7 */
+  --ax-text-secondary: #3c5055; /* Slate Mineral — 8.49:1 on #FFFFFF */
+  --ax-text-muted: #506469; /* Muted Mineral — 6.23:1 on #FFFFFF, 5.84:1 on #F6F8F7 */
+
+  /* Borders & Dividers */
+  --ax-border-subtle: #d6e0dd; /* Decorative separators & card outlines */
+  --ax-border-default: #a7b8b5; /* Standard field dividers */
+  --ax-border-strong: #6f8488; /* WCAG 1.4.11 non-text UI boundary — 3.93:1 on #FFFFFF */
+
+  /* Semantic Status Colors (Always pair with iconography + text labels) */
+  --ax-success: #136d3a; /* 6.40:1 on #FFFFFF */
+  --ax-success-soft: #e6f6ec;
+  --ax-success-border: #7ac49a;
+
+  --ax-warning: #8c4d00; /* 6.61:1 on #FFFFFF */
+  --ax-warning-soft: #fdf2dc;
+  --ax-warning-border: #dfaa54;
+
+  --ax-error: #b81d2c; /* 6.46:1 on #FFFFFF */
+  --ax-error-soft: #fdecee;
+  --ax-error-border: #e5949c;
+
+  --ax-info: #145899; /* 7.27:1 on #FFFFFF */
+  --ax-info-soft: #e9f2fc;
+  --ax-info-border: #8db9e5;
+
+  /* Focus Indicators (WCAG 2.2 SC 2.4.11 & 2.4.13 Dual-Ring) */
+  --ax-focus-ring: #086c68;
+  --ax-focus-halo: #ffffff;
+  --ax-focus-shadow: 0 0 0 2px var(--ax-focus-halo), 0 0 0 4.5px var(--ax-focus-ring);
+
+  /* Elevation */
+  --ax-shadow-xs: 0 1px 2px rgba(14, 23, 26, 0.05);
+  --ax-shadow-sm: 0 1px 3px rgba(14, 23, 26, 0.08), 0 1px 2px rgba(14, 23, 26, 0.04);
+  --ax-shadow-md: 0 6px 18px rgba(14, 23, 26, 0.08), 0 2px 6px rgba(14, 23, 26, 0.04);
+  --ax-shadow-lg: 0 16px 36px rgba(14, 23, 26, 0.14), 0 4px 12px rgba(14, 23, 26, 0.06);
+
+  /* Typography Stacks (Privacy-first: self-hosted or local fallback, zero third-party font pings) */
+  --ax-font-display:
+    'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --ax-font-heading:
+    'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --ax-font-ui:
+    'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ax-font-body:
+    'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', 'Inter', system-ui, -apple-system,
+    'Segoe UI', sans-serif;
+  --ax-font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Type Scale */
+  --ax-text-xs: 0.75rem; /* 12px */
+  --ax-text-sm: 0.875rem; /* 14px */
+  --ax-text-base: 1rem; /* 16px */
+  --ax-text-lg: 1.125rem; /* 18px */
+  --ax-text-xl: 1.25rem; /* 20px */
+  --ax-text-2xl: 1.5rem; /* 24px */
+  --ax-text-3xl: 2rem; /* 32px */
+  --ax-text-4xl: 2.75rem; /* 44px */
+
+  /* Radii & Motion */
+  --ax-radius-sm: 0.375rem; /* 6px */
+  --ax-radius-md: 0.625rem; /* 10px */
+  --ax-radius-lg: 0.875rem; /* 14px */
+  --ax-radius-xl: 1.25rem; /* 20px */
+  --ax-radius-pill: 9999px;
+
+  --ax-duration-fast: 120ms;
+  --ax-duration-base: 180ms;
+  --ax-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* ==========================================================================
+ * Dark Theme ("Deep Obsidian & Luminous Aperture")
+ * Avoids pure #000000 halation for astigmatic & low-vision comfort
+ * ========================================================================== */
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --ax-primary: #30dfcf; /* Luminous Aperture Teal — 11.46:1 on #0B1012 */
+  --ax-primary-hover: #5cead9;
+  --ax-primary-active: #1ac6b7;
+  --ax-primary-soft: #0d2b2a; /* 9.01:1 with --ax-primary */
+  --ax-primary-on: #051a19; /* 10.76:1 on --ax-primary */
+
+  --ax-secondary: #8cc4db; /* Mist Petrol — 9.33:1 on #12191C */
+  --ax-secondary-hover: #a9d6e8;
+  --ax-secondary-soft: #122732; /* 8.10:1 with --ax-secondary */
+  --ax-secondary-on: #071820; /* 9.50:1 on --ax-secondary */
+
+  --ax-accent: #f6b847; /* Luminous Threshold Amber — 10.81:1 on #0B1012 */
+  --ax-accent-hover: #facb70;
+  --ax-accent-fill: #f6b847;
+  --ax-accent-soft: #2e220d; /* 8.78:1 with --ax-accent */
+  --ax-accent-on: #171003; /* 10.67:1 on --ax-accent */
+
+  --ax-bg: #0b1012; /* Deep Obsidian canvas */
+  --ax-surface: #12191c; /* Primary card surface */
+  --ax-surface-subtle: #182226; /* Inset / secondary surface */
+  --ax-surface-elevated: #1f2c31; /* Floating toolbar / popover */
+  --ax-surface-hover: #233137;
+
+  --ax-text-primary: #f2f7f6; /* Crisp Alabaster — 17.69:1 on #0B1012 */
+  --ax-text-secondary: #b2c5c3; /* Cool Mineral — 9.87:1 on #12191C */
+  --ax-text-muted: #89a1a0; /* Muted Mist — 6.49:1 on #12191C */
+
+  --ax-border-subtle: #223035;
+  --ax-border-default: #354950;
+  --ax-border-strong: #637e83; /* WCAG 1.4.11 non-text UI boundary — 4.09:1 on #12191C */
+
+  --ax-success: #42e6a4; /* 11.07:1 on #12191C */
+  --ax-success-soft: #0d2b20;
+  --ax-success-border: #236e50;
+
+  --ax-warning: #f7c244; /* 10.79:1 on #12191C */
+  --ax-warning-soft: #2d210a;
+  --ax-warning-border: #7d5b14;
+
+  --ax-error: #ff6e7a; /* 6.57:1 on #12191C */
+  --ax-error-soft: #341318;
+  --ax-error-border: #8e2a37;
+
+  --ax-info: #6eb5ff; /* 8.22:1 on #12191C */
+  --ax-info-soft: #102438;
+  --ax-info-border: #295d91;
+
+  --ax-focus-ring: #30dfcf;
+  --ax-focus-halo: #0b1012;
+  --ax-focus-shadow: 0 0 0 2px var(--ax-focus-halo), 0 0 0 4.5px var(--ax-focus-ring);
+
+  --ax-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.32);
+  --ax-shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.42);
+  --ax-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --ax-shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.65);
+}
+
+/* System dark-mode auto-adoption when data-theme is not pinned */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --ax-primary: #30dfcf;
+    --ax-primary-hover: #5cead9;
+    --ax-primary-active: #1ac6b7;
+    --ax-primary-soft: #0d2b2a;
+    --ax-primary-on: #051a19;
+    --ax-secondary: #8cc4db;
+    --ax-secondary-hover: #a9d6e8;
+    --ax-secondary-soft: #122732;
+    --ax-secondary-on: #071820;
+    --ax-accent: #f6b847;
+    --ax-accent-hover: #facb70;
+    --ax-accent-fill: #f6b847;
+    --ax-accent-soft: #2e220d;
+    --ax-accent-on: #171003;
+    --ax-bg: #0b1012;
+    --ax-surface: #12191c;
+    --ax-surface-subtle: #182226;
+    --ax-surface-elevated: #1f2c31;
+    --ax-surface-hover: #233137;
+    --ax-text-primary: #f2f7f6;
+    --ax-text-secondary: #b2c5c3;
+    --ax-text-muted: #89a1a0;
+    --ax-border-subtle: #223035;
+    --ax-border-default: #354950;
+    --ax-border-strong: #637e83;
+    --ax-success: #42e6a4;
+    --ax-success-soft: #0d2b20;
+    --ax-success-border: #236e50;
+    --ax-warning: #f7c244;
+    --ax-warning-soft: #2d210a;
+    --ax-warning-border: #7d5b14;
+    --ax-error: #ff6e7a;
+    --ax-error-soft: #341318;
+    --ax-error-border: #8e2a37;
+    --ax-info: #6eb5ff;
+    --ax-info-soft: #102438;
+    --ax-info-border: #295d91;
+    --ax-focus-ring: #30dfcf;
+    --ax-focus-halo: #0b1012;
+    --ax-focus-shadow: 0 0 0 2px var(--ax-focus-halo), 0 0 0 4.5px var(--ax-focus-ring);
+  }
+}
+
+/* Universal Dual-Ring Accessible Focus Utility */
+.ax-focus-ring:focus-visible {
+  outline: 2.5px solid var(--ax-focus-ring);
+  outline-offset: 2px;
+  box-shadow: var(--ax-focus-shadow);
+}
+
+/* OpenType legibility features for Inter UI copy */
+.ax-ui-text {
+  font-family: var(--ax-font-ui);
+  font-feature-settings:
+    'cv05' 1,
+    'ss01' 1;
+}
+
+.ax-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ax-duration-fast: 0.01ms;
+    --ax-duration-base: 0.01ms;
+  }
+}
+
+@media (forced-colors: active) {
+  .ax-focus-ring:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+    box-shadow: none;
+  }
+}

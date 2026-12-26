@@ -1,0 +1,100 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="content-language" content="en" />
+    <title>Accessify Test Fixture — Accessibility Barriers</title>
+    <style>
+      @keyframes pulseMove {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(8px);
+        }
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #ffffff;
+        color: #111827;
+        padding: 24px;
+      }
+      .banner {
+        animation: pulseMove 2s infinite;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#article">Article</a>
+        <a href="#form-section">Contact Form</a>
+      </nav>
+    </header>
+
+    <main id="article">
+      <h1>Web Accessibility Test Fixture</h1>
+      <p id="low-contrast-text" style="color: #b5b5b5; background-color: #ffffff">
+        This paragraph intentionally uses very low contrast gray text on a white background so
+        Accessify can detect and improve it.
+      </p>
+      <p id="tiny-text" style="font-size: 9px">
+        This paragraph intentionally uses nine pixel typography that is too small to read
+        comfortably.
+      </p>
+
+      <h4>Skipped Heading Level Example</h4>
+
+      <p>
+        WCAG standards and ARIA attributes help screen reader users navigate pages with clear
+        contrast ratio and alt text.
+      </p>
+
+      <div id="animated-box" class="banner" style="animation: pulseMove 2s infinite">
+        Continuously animated promotional strip
+      </div>
+
+      <section id="controls">
+        <button id="no-outline-btn" type="button" style="outline: none">
+          No Focus Outline Button
+        </button>
+        <button id="icon-close-btn" type="button" data-tooltip="Close dialog">
+          <span class="icon-close"></span>
+        </button>
+        <button id="mystery-empty-btn" type="button"></button>
+        <div id="custom-role-btn" role="button">Custom Role Action</div>
+        <button id="labeled-icon-btn" type="button">
+          <img
+            id="decorative-icon"
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+            class="icon"
+            width="16"
+            height="16"
+          />
+          Continue
+        </button>
+        <img
+          id="content-photo"
+          src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+          width="320"
+          height="200"
+        />
+      </section>
+
+      <section id="form-section">
+        <h2>Contact Form</h2>
+        <form>
+          <input id="email-input" type="email" placeholder="Email address" />
+          <input id="unlabeled-mystery" type="text" />
+          <label for="already-labeled">Preferred Name</label>
+          <input id="already-labeled" type="text" />
+        </form>
+      </section>
+
+      <section id="sensitive-section">
+        <h2>Sensitive Code Block (Must Not Be Altered)</h2>
+        <pre><code id="code-sample" style="color: #b5b5b5; font-size: 10px;">const safe = true;</code></pre>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Accessify — सार्वभौमिक वेब सुगम्यता",
+    "description": "Extension full name"
+  },
+  "extShortName": {
+    "message": "Accessify",
+    "description": "Extension short name"
+  },
+  "extDescription": {
+    "message": "सुरक्षित व वापस लेने योग्य सुधार, दृश्य व पठन उपकरण, कीबोर्ड सहायता और WCAG 2.2 स्कैनिंग के साथ पूर्णतः स्थानीय वेब सुगम्यता सहायक।",
+    "description": "Extension description"
+  },
+  "cmdToggleToolbar": {
+    "message": "Accessify फ़्लोटिंग सुगम्यता टूलबार टॉगल करें"
+  },
+  "cmdToggleExtension": {
+    "message": "वर्तमान वेबसाइट पर Accessify सक्षम या अक्षम करें"
+  },
+  "cmdRunScan": {
+    "message": "वर्तमान पेज पर सुगम्यता स्कैन चलाएँ"
+  },
+  "cmdToggleTts": {
+    "message": "टेक्स्ट-टू-स्पीच पढ़ना शुरू या बंद करें"
+  }
+}

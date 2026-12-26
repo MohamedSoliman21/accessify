@@ -1,0 +1,62 @@
+{
+  "name": "accessify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free and open-source universal web accessibility browser extension",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @accessify/extension dev",
+    "build": "turbo run build",
+    "build:extension": "pnpm --filter @accessify/extension build",
+    "build:firefox": "pnpm --filter @accessify/extension build:firefox",
+    "zip": "pnpm --filter @accessify/extension zip",
+    "typecheck": "turbo run typecheck",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:unit": "vitest run packages",
+    "test:integration": "vitest run tests/integration",
+    "test:regression": "vitest run tests/regression",
+    "test:perf": "vitest run tests/performance",
+    "test:e2e": "playwright test",
+    "test:all": "pnpm typecheck && pnpm lint && pnpm test && pnpm build:extension && pnpm test:e2e",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@eslint/js": "^9.25.0",
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0",
+    "@typescript-eslint/eslint-plugin": "^8.31.0",
+    "@typescript-eslint/parser": "^8.31.0",
+    "eslint": "^9.25.0",
+    "eslint-config-prettier": "^10.1.2",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.0.0",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.5.3",
+    "turbo": "^2.5.2",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.31.0",
+    "vitest": "^4.1.12"
+  },
+  "pnpm": {
+    "overrides": {
+      "shell-quote": ">=1.9.0",
+      "tmp": ">=0.2.6",
+      "adm-zip": ">=0.6.1",
+      "happy-dom": ">=21.0.4",
+      "esbuild": ">=0.28.2"
+    }
+  }
+}

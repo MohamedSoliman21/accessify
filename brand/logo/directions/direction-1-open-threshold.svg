@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Direction 1: Open Threshold (Recommended)">
+  <title>Direction 1: Open Threshold (Recommended)</title>
+  <g id="accessify-open-threshold">
+    <path id="arch-canopy" d="M26.07 9.39 Q27.1 7 29.7 7 L34.3 7 Q36.9 7 37.93 9.39 L45.4 26.68 Q45.8 27.6 44.8 27.6 L36.36 27.6 Q35.56 27.6 35.24 26.87 L32 19.36 L16.53 55.16 Q15.74 57 13.74 57 L8.1 57 Q5.5 57 6.53 54.61 Z" fill="#0E171A"/>
+    <path id="open-threshold" d="M29.39 37.9 Q29.87 36.8 31.07 36.8 L48.77 36.8 Q49.77 36.8 50.17 37.72 L57.47 54.61 Q58.5 57 55.9 57 L50.26 57 Q48.26 57 47.47 55.16 L43.51 46 L27.09 46 Q25.89 46 26.37 44.9 Z" fill="#086C68"/>
+  </g>
+</svg>

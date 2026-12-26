@@ -1,0 +1,723 @@
+{
+  "common": {
+    "appName": "Accessify",
+    "tagline": "Accesibilidad Web Universal",
+    "language": "Idioma",
+    "back": "Atrás",
+    "continue": "Continuar",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "save": "Guardar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "remove": "Quitar",
+    "enable": "Activar",
+    "disable": "Desactivar",
+    "enabled": "Activado",
+    "disabled": "Desactivado",
+    "paused": "Pausado",
+    "active": "Activo",
+    "on": "Sí",
+    "off": "No",
+    "default": "Predeterminado",
+    "loading": "Cargando tus preferencias locales de accesibilidad…",
+    "loadingShort": "Cargando preferencias…",
+    "skipToMain": "Saltar al contenido principal"
+  },
+  "themes": {
+    "default": "Predeterminado del Sitio",
+    "high-contrast": "Alto Contraste",
+    "dark": "Modo Oscuro",
+    "light": "Modo Claro",
+    "system": "Tema del Sistema",
+    "followSystem": "Seguir Tema del Sistema",
+    "sepia": "Sepia cálido (bajo brillo)",
+    "warm-dark": "Oscuro cálido suave"
+  },
+  "fonts": {
+    "default": "Predeterminado del Sitio",
+    "system-sans": "Sans-Serif Limpia del Sistema",
+    "atkinson": "Atkinson Hyperlegible (respaldo Verdana)",
+    "lexend": "Lexend (respaldo Segoe UI)",
+    "verdana": "Verdana",
+    "georgia": "Georgia Serif",
+    "opendyslexic": "OpenDyslexic (si está instalada, con respaldo accesible)"
+  },
+  "colorFilters": {
+    "none": "Ninguno",
+    "protanopia": "Asistencia Protanopía (Rojo débil)",
+    "deuteranopia": "Asistencia Deuteranopía (Verde débil)",
+    "tritanopia": "Asistencia Tritanopía (Azul-Amarillo)"
+  },
+  "positions": {
+    "bottom-right": "Inferior Derecha",
+    "bottom-left": "Inferior Izquierda",
+    "top-right": "Superior Derecha",
+    "top-left": "Superior Izquierda"
+  },
+  "profiles": {
+    "badges": {
+      "builtIn": "Integrado",
+      "custom": "Personalizado",
+      "active": "Activo"
+    },
+    "actions": {
+      "apply": "Aplicar Perfil",
+      "reapply": "Reaplicar Perfil",
+      "resetDefault": "Restablecer",
+      "exportJson": "Exportar JSON"
+    },
+    "builtIn": {
+      "general": {
+        "name": "General",
+        "description": "Ajuste equilibrado diario con foco de teclado visible, enlaces de salto y reparaciones seguras automáticas."
+      },
+      "low-vision": {
+        "name": "Baja Visión",
+        "description": "Tipografía más grande, paleta de alto contraste, enlaces y botones resaltados, anillos de foco visibles y puntero grande."
+      },
+      "reading": {
+        "name": "Lectura",
+        "description": "Escala de texto cómoda, interlineado amplio, ancho óptimo, regla de lectura e indicador de progreso."
+      },
+      "dyslexia-friendly": {
+        "name": "Amigable con Dislexia",
+        "description": "Espaciado claro entre letras y palabras, fuentes amigables para dislexia, regla de lectura y superficies serenas."
+      },
+      "focus": {
+        "name": "Enfoque",
+        "description": "Reduce distracciones visuales, pausa animaciones, resalta el contenido principal y activa el enfoque de lectura."
+      },
+      "motor-support": {
+        "name": "Soporte Motor",
+        "description": "Objetivos interactivos más grandes, mayor espaciado, resaltado de objetivos y navegación sólida con teclado."
+      },
+      "custom": {
+        "name": "Personalizado",
+        "description": "Tu espacio personal. Combina libremente cualquier ajuste visual, de lectura, teclado, cognitivo y motor."
+      }
+    }
+  },
+  "components": {
+    "dialog": {
+      "closeAria": "Cerrar diálogo",
+      "close": "Cerrar"
+    },
+    "issueCard": {
+      "wcag": "WCAG {level}",
+      "sc": "SC {criterion}",
+      "repaired": "Reparado",
+      "recommendation": "Recomendación:",
+      "document": "(documento)",
+      "manualVerification": "Se recomienda verificación manual",
+      "severity": {
+        "critical": "Crítico",
+        "serious": "Grave",
+        "moderate": "Moderado",
+        "minor": "Menor"
+      },
+      "repairability": {
+        "automatic": "Automático",
+        "assisted": "Asistido",
+        "manual": "Manual"
+      },
+      "highlightOnPage": "Resaltar en la página"
+    }
+  },
+  "shortcuts": {
+    "toolbar": {
+      "title": "Alternar Barra Flotante",
+      "description": "Muestra u oculta la barra rápida de accesibilidad en cualquier página.",
+      "short": "Mostrar u ocultar la barra flotante de accesibilidad"
+    },
+    "site": {
+      "title": "Activar / Pausar en el Sitio",
+      "description": "Activa o pausa Accessify solo en el sitio actual sin afectar a otros.",
+      "short": "Activar o desactivar Accessify en el sitio actual"
+    },
+    "scan": {
+      "title": "Ejecutar Análisis WCAG",
+      "description": "Audita la página actual en busca de barreras WCAG 2.2 comunes.",
+      "short": "Ejecutar análisis WCAG 2.2 en la página actual"
+    },
+    "tts": {
+      "title": "Leer Página en Voz Alta",
+      "description": "Inicia o detiene la lectura local en voz alta con resaltado de oraciones.",
+      "short": "Iniciar o detener la lectura en voz alta"
+    },
+    "main": {
+      "short": "Saltar el foco al contenido principal"
+    },
+    "headingsLandmarks": {
+      "short": "Ir al siguiente encabezado / región"
+    },
+    "quickJump": {
+      "short": "Abrir diálogo de salto rápido"
+    }
+  },
+  "onboarding": {
+    "subtitle": "Configuración de Accesibilidad Web Universal",
+    "skip": "Omitir configuración",
+    "stepProgress": "Paso {current} de {total}: {label}",
+    "steps": {
+      "welcome": "Bienvenida",
+      "profile": "Perfil",
+      "customize": "Personalizar",
+      "shortcuts": "Atajos"
+    },
+    "welcome": {
+      "badge": "100% Local y Privado",
+      "title": "Haz que cada sitio web sea cómodo de leer y navegar",
+      "body": "Accessify adapta las páginas web a tus preferencias visuales, de lectura, cognitivas y motoras directamente en tu dispositivo. Cada ajuste es reversible al instante.",
+      "pillars": {
+        "comfort": {
+          "title": "Comodidad Personalizada",
+          "body": "Ajusta tipografía, temas de alto contraste, reglas de lectura e indicadores de foco por sitio o globalmente."
+        },
+        "repairs": {
+          "title": "Reparaciones Automáticas Seguras",
+          "body": "Mejora automáticamente el bajo contraste, focos faltantes y barreras WCAG 2.2 comunes con reversión en un clic."
+        },
+        "privacy": {
+          "title": "Cero Rastreo",
+          "body": "Sin cuentas, sin sincronización en la nube y sin telemetría. Todo permanece en tu navegador."
+        }
+      }
+    },
+    "profile": {
+      "title": "Elige un perfil inicial",
+      "body": "Selecciona el ajuste preestablecido que mejor se adapte a tu navegación. Puedes cambiarlo en cualquier momento.",
+      "selected": "Seleccionado",
+      "active": "Perfil activo",
+      "select": "Seleccionar perfil"
+    },
+    "customize": {
+      "title": "Ajusta tus valores predeterminados",
+      "body": "Configura las preferencias principales y previsualiza el texto en vivo. Los cambios se guardan automáticamente.",
+      "cardTitle": "Preferencias Rápidas",
+      "cardSubtitle": "Se aplican en todos los sitios salvo anulación por sitio.",
+      "fontSize": "Tamaño de Texto",
+      "fontSizeDesc": "Escala la tipografía para facilitar la lectura.",
+      "theme": "Tema Visual",
+      "themeDesc": "Anula el contraste y el esquema de colores.",
+      "toolbar": "Mostrar Barra Flotante",
+      "toolbarDesc": "Mantén una barra compacta de accesibilidad en las páginas web.",
+      "toolbarPos": "Posición de la Barra",
+      "autoRepair": "Aplicar Reparaciones Seguras",
+      "autoRepairDesc": "Corrige automáticamente bajo contraste, focos faltantes y mejoras ARIA seguras."
+    },
+    "preview": {
+      "label": "Vista Previa",
+      "heading": "Título de Artículo de Ejemplo",
+      "body": "Una tipografía accesible y un contraste claro hacen que leer en la web sea más tranquilo y sencillo.",
+      "link": "Enlace destacado de ejemplo",
+      "activeProfile": "Perfil activo:"
+    },
+    "ready": {
+      "title": "¡Todo listo!",
+      "body": "Accessify está activo y listo. Estos son los atajos de teclado disponibles en cualquier página web.",
+      "openSettings": "Abrir Configuración Completa",
+      "finish": "Finalizar y Navegar"
+    }
+  },
+  "popup": {
+    "enableGloballyAria": "Activar Accessify globalmente",
+    "status": {
+      "sectionAria": "Estado de accesibilidad del sitio actual",
+      "currentWebsite": "Sitio Web Actual",
+      "checkingTab": "Comprobando pestaña activa…",
+      "disableOnSite": "Desactivar aquí",
+      "enableOnSite": "Activar aquí",
+      "improvementsApplied": "Mejoras Aplicadas",
+      "scanStatus": "Estado del Análisis",
+      "scanning": "Analizando…",
+      "issuesCount": "{count} problemas",
+      "notScanned": "Sin analizar",
+      "restricted": "Restringido",
+      "criticalCount": "{count} críticos",
+      "seriousCount": "{count} graves",
+      "moderateCount": "{count} moderados",
+      "viewReport": "Ver Informe",
+      "restrictedAlert": "Las páginas internas del navegador no pueden modificarse. Abre cualquier sitio web para usar los controles.",
+      "scanPage": "Analizar Página",
+      "resetPage": "Restablecer"
+    },
+    "profile": {
+      "sectionAria": "Perfil de accesibilidad",
+      "label": "Perfil de Accesibilidad Activo"
+    },
+    "quickControls": {
+      "sectionAria": "Controles rápidos de accesibilidad",
+      "heading": "Controles Rápidos",
+      "textSize": "Tamaño del Texto",
+      "theme": "Tema de Color y Contraste",
+      "highlightLinks": "Resaltar Enlaces",
+      "reduceAnimations": "Reducir Animaciones",
+      "readingRuler": "Regla de Lectura",
+      "autoSafeRepairs": "Reparaciones Seguras Automáticas",
+      "readAloud": "Leer en Voz Alta",
+      "stopReading": "Detener Lectura",
+      "readingMode": "Modo Lectura"
+    },
+    "footer": {
+      "toggleToolbar": "Alternar Barra",
+      "showToolbar": "Mostrar Barra",
+      "fullSettings": "Configuración",
+      "privacyNote": "Local · Sin recopilación de historial"
+    }
+  },
+  "toolbar": {
+    "title": "Barra Accessify",
+    "regionAria": "Barra de Accesibilidad Accessify",
+    "openAria": "Abrir barra de accesibilidad Accessify",
+    "disabledSuffix": "{origin} (Desactivado)",
+    "hide": "Ocultar",
+    "hideAria": "Ocultar barra",
+    "close": "Cerrar",
+    "closeAria": "Cerrar panel de barra",
+    "sections": {
+      "profilePosition": "Perfil y Posición",
+      "quickControls": "Controles Rápidos",
+      "pageAccessibility": "Accesibilidad de Página"
+    },
+    "labels": {
+      "activePreset": "Perfil Activo",
+      "toolbarPosition": "Posición de la Barra",
+      "textSize": "Tamaño del Texto: {scale}%",
+      "repairsApplied": "{count} reparaciones aplicadas",
+      "lastScan": "Último análisis: {total} problemas ({critical} críticos, {serious} graves).",
+      "assistedSuggestions": "Sugerencias Asistidas ({count})",
+      "reviewAppliedRepairs": "Revisar reparaciones aplicadas ({count})"
+    },
+    "buttons": {
+      "highContrast": "Alto Contraste",
+      "highlightLinks": "Resaltar Enlaces",
+      "reduceMotion": "Reducir Movimiento",
+      "readingRuler": "Regla de Lectura",
+      "readingMode": "Modo Lectura",
+      "readAloud": "Leer en Voz Alta",
+      "stopReading": "Detener Lectura",
+      "scanPage": "Analizar Página",
+      "scanning": "Analizando…",
+      "applySuggestion": "Aplicar Sugerencia",
+      "resetPage": "Restablecer Página",
+      "enableOnSite": "Activar en Sitio",
+      "disableOnSite": "Desactivar en Sitio",
+      "fullSettings": "Configuración",
+      "decreaseTextSize": "Reducir el tamaño del texto",
+      "resetTextSize": "Restablecer tamaño de texto al 100%",
+      "increaseTextSize": "Aumentar el tamaño del texto",
+      "undoRepair": "Deshacer reparación",
+      "quickJump": "Salto rápido"
+    },
+    "announcements": {
+      "scanComplete": "Análisis de accesibilidad completado",
+      "appliedSuggestion": "Sugerencia aplicada: {description}",
+      "pageReset": "Se restablecieron todas las modificaciones de Accessify en esta página",
+      "repairUndone": "Reparación de accesibilidad deshecha"
+    }
+  },
+  "options": {
+    "sidebar": {
+      "subtitle": "Ajustes de Accesibilidad",
+      "navAria": "Secciones de configuración de Accessify",
+      "setupGuide": "Abrir Guía de Inicio"
+    },
+    "storageError": "Error de Almacenamiento",
+    "sections": {
+      "overview": {
+        "label": "Resumen",
+        "subtitle": "Estado, perfil activo, barra flotante y atajos"
+      },
+      "visual": {
+        "label": "Accesibilidad Visual",
+        "subtitle": "Tipografía, espaciado, temas de contraste, filtros de color y resaltados"
+      },
+      "reading": {
+        "label": "Accesibilidad de Lectura",
+        "subtitle": "Texto a voz, regla de lectura, modo lectura y progreso"
+      },
+      "keyboard": {
+        "label": "Navegación por Teclado",
+        "subtitle": "Visibilidad del foco, enlaces de salto, atajos y estructura"
+      },
+      "screenReader": {
+        "label": "Asistencia de Lector de Pantalla",
+        "subtitle": "Nombres accesibles, validación ARIA, regiones y anuncios en vivo"
+      },
+      "cognitive": {
+        "label": "Accesibilidad Cognitiva",
+        "subtitle": "Reducción de distracciones, movimiento reducido, enfoque y glosario"
+      },
+      "motor": {
+        "label": "Accesibilidad Motora",
+        "subtitle": "Objetivos más grandes, espaciado, resaltado y clic por permanencia"
+      },
+      "repairs": {
+        "label": "Reparaciones Automáticas",
+        "subtitle": "Reglas conservadoras, umbral de confianza y reversión segura"
+      },
+      "reports": {
+        "label": "Informes de Accesibilidad",
+        "subtitle": "Informes WCAG 2.2, filtros, exportación y listas de verificación manual"
+      },
+      "profiles": {
+        "label": "Perfiles",
+        "subtitle": "Perfiles integrados y personalizados de accesibilidad"
+      },
+      "exceptions": {
+        "label": "Excepciones de Sitios",
+        "subtitle": "Activación por origen y perfiles por sitio web"
+      },
+      "privacy": {
+        "label": "Privacidad y Ajustes",
+        "subtitle": "Privacidad local, exportar/importar y gestión de datos"
+      }
+    },
+    "overview": {
+      "statusCard": "Estado",
+      "activePresetLabel": "Perfil activo:",
+      "savedReportsCard": "Informes Guardados",
+      "viewReportsLink": "Ver Informes de Accesibilidad",
+      "overridesCard": "Reglas por Sitio",
+      "manageExceptionsLink": "Gestionar Excepciones de Sitios",
+      "coreControlsTitle": "Controles Principales",
+      "coreControlsDesc": "Controla Accessify globalmente, cambia perfiles y configura la barra flotante.",
+      "enableGlobally": "Activar Accessify Globalmente",
+      "enableGloballyDesc": "Aplica tus ajustes y reparaciones seguras en sitios inspeccionables.",
+      "activeProfile": "Perfil de Accesibilidad Activo",
+      "activeProfileDesc": "Los perfiles son ajustes configurables de usabilidad, no diagnósticos médicos.",
+      "showToolbar": "Mostrar Barra Flotante de Accesibilidad",
+      "showToolbarDesc": "Inyecta una barra de acceso rápido aislada con Shadow DOM en las páginas.",
+      "toolbarPosition": "Posición de la Barra Flotante",
+      "shortcutsTitle": "Atajos de Teclado",
+      "shortcutsDesc": "También puedes personalizar los atajos desde la configuración de extensiones de tu navegador."
+    },
+    "visual": {
+      "typographyTitle": "Tipografía y Espaciado",
+      "typographyDesc": "Mejora la legibilidad del texto sin alterar editores de código, matemáticas o lienzos.",
+      "fontSize": "Escala de Tamaño de Fuente",
+      "fontSizeDesc": "Escala proporcionalmente la tipografía del 80% al 200%.",
+      "fontFamily": "Familia Tipográfica",
+      "fontFamilyDesc": "Solo usa fuentes locales — nunca carga scripts externos.",
+      "lineHeight": "Altura de Línea",
+      "letterSpacing": "Espaciado entre Letras",
+      "wordSpacing": "Espaciado entre Palabras",
+      "readingWidth": "Ancho de Columna de Lectura",
+      "readingWidthDesc": "Deja en 0 para el ancho del sitio o elige 55–100 caracteres por línea.",
+      "colorTitle": "Color, Contraste y Filtros Visuales",
+      "colorDesc": "Personaliza temas, escala de grises y matrices de asistencia cromática.",
+      "colorTheme": "Tema de Color",
+      "grayscale": "Intensidad de Escala de Grises",
+      "colorFilter": "Filtro de Visión del Color",
+      "highlightsTitle": "Resaltados y Superficies",
+      "highlightLinks": "Resaltar Enlaces",
+      "highlightLinksDesc": "Añade subrayados de alto contraste y bordes sutiles a todos los enlaces.",
+      "highlightButtons": "Resaltar Botones",
+      "highlightButtonsDesc": "Destaca botones y controles ARIA interactivos.",
+      "focusIndicators": "Indicadores de Foco Visibles",
+      "focusIndicatorsDesc": "Garantiza un contorno doble de alto contraste al navegar con teclado.",
+      "largerCursor": "Cursor Más Grande",
+      "largerCursorDesc": "Muestra un cursor más grande de alto contraste dentro de las páginas.",
+      "simplifyBackground": "Simplificar Fondos",
+      "simplifyBackgroundDesc": "Elimina imágenes de fondo distractoras y desenfoques.",
+      "resetButton": "Restablecer Ajustes Visuales",
+      "paragraphSpacing": "Espaciado de párrafos (WCAG 1.4.12)",
+      "paragraphSpacingDesc": "Agrega espacio debajo de párrafos, listas y citas sin alterar código ni fórmulas.",
+      "forceLeftAlign": "Desactivar texto justificado",
+      "forceLeftAlignDesc": "Alinea el texto al inicio de lectura (izquierda en LTR, derecha en RTL) para evitar huecos irregulares."
+    },
+    "reading": {
+      "defaultVoice": "Voz Predeterminada del Navegador",
+      "ttsUnavailableTitle": "API Web Speech No Disponible",
+      "ttsUnavailableBody": "Tu navegador no expone la API Web Speech. La regla de lectura, modo lectura y tipografía siguen funcionando.",
+      "ttsTitle": "Texto a Voz (Web Speech API)",
+      "ttsDesc": "Lee localmente el texto seleccionado o el contenido principal mediante la síntesis del navegador.",
+      "ttsEnable": "Activar Controles de Texto a Voz",
+      "speechSpeed": "Velocidad de Lectura",
+      "preferredVoice": "Voz Preferida",
+      "highlightSentence": "Resaltar Oración Actual",
+      "highlightParagraph": "Resaltar Párrafo Actual",
+      "rulerSectionTitle": "Regla de Lectura, Modo y Progreso",
+      "readingRuler": "Regla de Lectura",
+      "readingRulerDesc": "Muestra una guía horizontal translúcida que sigue tu puntero y foco.",
+      "rulerHeight": "Altura de la Regla",
+      "rulerOpacity": "Opacidad de la Regla",
+      "readingProgress": "Indicador de Progreso de Lectura",
+      "readingProgressDesc": "Muestra una barra sutil de progreso en el borde superior.",
+      "autoReadingMode": "Abrir Modo Lectura Automáticamente",
+      "autoReadingModeDesc": "Conserva siempre el regreso en un clic a la página original.",
+      "lineWidth": "Ancho de Línea del Modo Lectura",
+      "ttsClickToRead": "Clic en párrafo para leer en voz alta",
+      "ttsClickToReadDesc": "Haz clic en cualquier párrafo o encabezado para empezar a leer desde ahí (ignora enlaces, botones y formularios).",
+      "rulerMode": "Estilo de guía de lectura",
+      "rulerModeDesc": "Elige una banda de resaltado o una máscara atenuada con ventana clara.",
+      "rulerModeHighlight": "Banda de resaltado",
+      "rulerModeMask": "Máscara de enfoque"
+    },
+    "keyboard": {
+      "title": "Navegación por Teclado y Foco",
+      "desc": "Mejora la visibilidad del foco y regiones sin romper los atajos del sitio.",
+      "enhancedFocus": "Indicadores de Foco Mejorados",
+      "enhancedFocusDesc": "Aplica un contorno doble de alto contraste a los elementos enfocados.",
+      "skipToMain": "Enlace Saltar al Contenido Principal",
+      "skipToMainDesc": "Añade un enlace de salto accesible si el sitio no incluye uno.",
+      "highlightFocusable": "Resaltar Elementos Enfocables",
+      "highlightFocusableDesc": "Resalta los controles accesibles por teclado en la página.",
+      "shortcuts": "Atajos de Regiones y Encabezados",
+      "shortcutsDesc": "Alt+Shift+M (Principal), Alt+Shift+H (Siguiente Encabezado), Alt+Shift+L (Siguiente Región). Nunca interfiere al escribir.",
+      "improveStructure": "Mejorar Controles Interactivos Mal Estructurados",
+      "improveStructureDesc": "Añade tabindex='0' y Enter/Espacio solo a roles ARIA interactivos explícitos sin foco.",
+      "focusNotObscured": "Evitar foco oculto (SC 2.4.11)",
+      "focusNotObscuredDesc": "Compensa cabeceras y pies fijos al desplazar el elemento con foco.",
+      "customShortcutsTitle": "Atajos de navegación personalizables",
+      "customShortcutsDesc": "Haz clic en un campo y pulsa un modificador (Alt, Ctrl o Meta) más una tecla. Pulsa Escape para cancelar.",
+      "resetShortcuts": "Restablecer atajos",
+      "shortcutJumpMain": "Ir al contenido principal",
+      "shortcutNextHeading": "Siguiente encabezado",
+      "shortcutNextLandmark": "Siguiente región",
+      "shortcutQuickJump": "Abrir diálogo de salto rápido",
+      "shortcutConflict": "Conflicto",
+      "shortcutPressKeys": "Pulsa atajo…"
+    },
+    "screenReader": {
+      "policyTitle": "Política Conservadora de Nombres Accesibles",
+      "policyBody": "Accessify nunca sobrescribe nombres accesibles válidos ni inventa texto alternativo desde nombres de archivo. Las barreras que requieren criterio humano se marcan para revisión manual.",
+      "title": "Detección y Asistencia de Lector de Pantalla",
+      "liveAnnouncements": "Anuncios en Regiones Vivas",
+      "liveAnnouncementsDesc": "Anuncia acciones de barra, análisis y atajos para NVDA, VoiceOver y Narrator.",
+      "safeAria": "Mejora Segura de Región Principal",
+      "safeAriaDesc": "Añade role='main' solo si falta y existe un único contenedor principal claro.",
+      "detectMissingAlt": "Detectar Imágenes sin Descripción",
+      "detectEmptyButtons": "Detectar Botones Vacíos",
+      "detectUnlabeledControls": "Detectar Controles sin Etiqueta",
+      "detectHeadingIssues": "Detectar Jerarquía de Encabezados",
+      "detectMissingLang": "Detectar Idioma de Documento Faltante",
+      "detectMissingLandmarks": "Detectar Regiones Faltantes",
+      "detectAriaIssues": "Detectar Uso Inválido de ARIA",
+      "verbosity": "Nivel de detalle de anuncios",
+      "verbosityDesc": "Controla cuánta información cortés envía Accessify a las regiones activas.",
+      "verbosityMinimal": "Mínimo (solo esenciales y alertas)",
+      "verbosityStandard": "Estándar (equilibrado)",
+      "verbosityDetailed": "Detallado (contexto completo)",
+      "accNameInspector": "Inspector emergente de nombre accesible",
+      "accNameInspectorDesc": "Muestra el cálculo de precedencia AccName para controles enfocados o señalados (Esc para ocultar)."
+    },
+    "cognitive": {
+      "policyTitle": "Contenido Original Siempre Preservado",
+      "policyBody": "Accessify nunca reescribe silenciosamente información legal, financiera o médica. El modo lectura y las explicaciones funcionan junto al texto original.",
+      "title": "Accesibilidad Cognitiva y Enfoque",
+      "reduceAnimations": "Reducir Animaciones y Movimiento",
+      "reduceAnimationsDesc": "Pausa animaciones CSS y desplazamientos suaves.",
+      "reduceDistractions": "Reducir Distracciones Visuales",
+      "reduceDistractionsDesc": "Atenúa barras laterales y zonas promocionales, mostrándolas al pasar el cursor.",
+      "hideDecorative": "Ocultar Elementos Decorativos No Semánticos",
+      "highlightImportant": "Resaltar Contenido Importante",
+      "highlightImportantDesc": "Acentúa encabezados principales y citas en el contenido.",
+      "readingFocus": "Modo de Enfoque de Lectura",
+      "readingFocusDesc": "Atenúa suavemente los párrafos cercanos al enfocar un párrafo.",
+      "breakLongText": "Dividir Textos Largos en Secciones Claras",
+      "breakLongTextDesc": "Añade espaciado cómodo y divisores sutiles entre párrafos largos.",
+      "terminologyHelper": "Glosario Local en Lenguaje Sencillo",
+      "terminologyHelperDesc": "Muestra explicaciones sin conexión para términos técnicos dentro del Modo Lectura.",
+      "simplifiedReading": "Modo Lectura Simplificado por Defecto"
+    },
+    "motor": {
+      "limitationsTitle": "Limitaciones del Navegador y Sistema Operativo",
+      "limitationsBody": "Las extensiones pueden ampliar objetivos, espaciar controles, resaltar zonas y activar clic por permanencia en páginas web, pero no controlan la velocidad del puntero del sistema ni iframes externos.",
+      "title": "Soporte Motor y de Puntero",
+      "largerTargets": "Objetivos Interactivos Más Grandes",
+      "largerTargetsDesc": "Aumenta el tamaño mínimo de clic/toque para botones, enlaces y formularios.",
+      "minTargetSize": "Tamaño Mínimo del Objetivo",
+      "increasedSpacing": "Mayor Espaciado entre Controles",
+      "increasedSpacingDesc": "Añade margen exterior entre controles adyacentes.",
+      "clickHighlight": "Resaltado de Objetivo de Clic",
+      "clickHighlightDesc": "Dibuja un borde discontinuo nítido alrededor del elemento activo.",
+      "dwellClick": "Asistencia de Clic por Permanencia",
+      "dwellClickDesc": "Mantener el cursor sobre un control activa un clic tras el retraso configurado.",
+      "dwellDelay": "Retraso de Clic por Permanencia",
+      "pointerAssistance": "Asistencia al Pasar el Puntero",
+      "extendedTiming": "Sugerencias de Tiempo Extendido",
+      "extendedTimingDesc": "Ayuda a mantener accesibles las alertas temporales cuando la página lo permite."
+    },
+    "repairs": {
+      "ownershipTitle": "Reparaciones Seguras, Verificadas y Reversibles",
+      "ownershipBody": "Cada reparación registra el estado DOM original y se verifica inmediatamente. Si falla, se revierte automáticamente sin sobrescribir cambios posteriores del sitio.",
+      "policyTitle": "Política del Motor de Reparación",
+      "enableEngine": "Activar Motor de Reparación Automática",
+      "enableEngineDesc": "Inspecciona cambios dinámicos del DOM incrementalmente.",
+      "autoApply": "Aplicar Automáticamente Reparaciones Seguras de Alta Confianza",
+      "autoApplyDesc": "Si se desactiva, las sugerencias pasan a revisión manual.",
+      "showAssisted": "Mostrar Sugerencias Asistidas en la Barra",
+      "showAssistedDesc": "Muestra mejoras de confianza media que requieren tu aprobación.",
+      "minConfidence": "Umbral Mínimo de Confianza",
+      "minConfidenceDesc": "Solo se aplican automáticamente reparaciones que alcancen este puntaje.",
+      "rulesTitle": "Reglas Individuales de Reparación (11 Reglas)",
+      "rulesDesc": "Activa o desactiva cada regla conservadora de forma independiente.",
+      "wcagBadge": "WCAG {wcag}",
+      "rules": {
+        "missing-image-alt": {
+          "name": "Texto Alternativo Faltante en Imágenes",
+          "summary": "Marca iconos decorativos con alt=\"\" y señala imágenes de contenido para revisión manual."
+        },
+        "empty-button": {
+          "name": "Detección de Botones Vacíos",
+          "summary": "Añade aria-label solo si hay información clara de icono o tooltip."
+        },
+        "missing-form-label": {
+          "name": "Etiqueta Faltante en Formularios",
+          "summary": "Deriva aria-label desde placeholder o texto adyacente solo si no existe etiqueta."
+        },
+        "low-contrast": {
+          "name": "Bajo Contraste de Texto",
+          "summary": "Ajusta mínimamente el color del texto preservando el tono para cumplir WCAG AA."
+        },
+        "missing-focus-indicator": {
+          "name": "Indicador de Foco Faltante",
+          "summary": "Restaura un contorno de foco reversible cuando el sitio oculta el outline."
+        },
+        "inadequate-text-size": {
+          "name": "Asistencia de Tamaño de Texto",
+          "summary": "Eleva textos legibles menores a 12px hasta 14px excluyendo código y matemáticas."
+        },
+        "missing-document-lang": {
+          "name": "Idioma del Documento Faltante",
+          "summary": "Define <html lang> desde metadatos explícitos o propone el idioma del navegador."
+        },
+        "heading-hierarchy": {
+          "name": "Detección de Jerarquía de Encabezados",
+          "summary": "Detecta falta de <h1> y saltos de nivel sin reemplazar etiquetas HTML."
+        },
+        "unclear-interactive-element": {
+          "name": "Acceso por Teclado a Elementos Interactivos",
+          "summary": "Añade tabindex=\"0\" y Enter/Espacio a roles ARIA interactivos sin acceso por teclado."
+        },
+        "reduced-motion": {
+          "name": "Mejoras de Movimiento Reducido",
+          "summary": "Pausa animaciones CSS infinitas y elementos <marquee> de forma reversible."
+        },
+        "target-size-minimum": {
+          "name": "Tamaño mínimo de objetivo (Asistido)",
+          "summary": "Ofrece ampliación opcional a 24×24px para controles independientes pequeños (exime enlaces en línea)."
+        }
+      }
+    },
+    "reports": {
+      "disclaimerTitle": "Alcance del Análisis y Aviso WCAG",
+      "disclaimerBody": "Las comprobaciones automáticas detectan barreras comunes alineadas con WCAG 2.2, pero no verifican todos los requisitos humanos ni constituyen certificación oficial. Las revisiones manuales siguen siendo esenciales.",
+      "emptyTitle": "Aún No Hay Informes",
+      "emptyBody": "Abre cualquier sitio y pulsa Analizar Página desde el popup o la barra flotante para generar un informe local de axe-core + WCAG 2.2.",
+      "storedTitle": "Informes Locales Guardados ({count})",
+      "storedDesc": "Selecciona un origen analizado para revisar problemas y verificaciones manuales.",
+      "exportJson": "Exportar JSON",
+      "exportMarkdown": "Exportar Markdown",
+      "clearReports": "Borrar Informes",
+      "scannedOrigin": "Origen Analizado",
+      "originOption": "{origin} ({count} problemas)",
+      "filterSeverity": "Filtrar por Severidad",
+      "allSeverities": "Todas las Severidades",
+      "filterRepairability": "Filtrar por Reparabilidad",
+      "allCategories": "Todas las Categorías",
+      "totalDetected": "Total Detectados",
+      "appliedRepairs": "Reparaciones Aplicadas",
+      "unresolved": "Sin Resolver",
+      "scanDuration": "Duración",
+      "boundariesTitle": "Límites de Inspección Detectados",
+      "detectedIssuesAria": "Problemas de accesibilidad detectados",
+      "detectedIssuesTitle": "Problemas Detectados ({count})",
+      "noMatchingIssues": "No hay problemas que coincidan con los filtros.",
+      "manualChecklistTitle": "Lista de Verificación Manual",
+      "manualChecklistDesc": "Comprobaciones humanas necesarias junto con el análisis automático WCAG 2.2.",
+      "needsReview": "Requiere revisión",
+      "passedChecks": "Comprobaciones superadas",
+      "clearConfirmTitle": "¿Eliminar todos los informes guardados?",
+      "clearConfirmBody": "Esto eliminará todos los informes de accesibilidad almacenados localmente en este navegador. Tus ajustes y perfiles permanecerán intactos.",
+      "tabsAria": "Categorías del informe",
+      "tabViolations": "Infracciones confirmadas ({count})",
+      "tabNeedsReview": "Requiere revisión ({count})",
+      "tabManual": "Lista manual ({count})",
+      "noNeedsReview": "No se informaron elementos que requieran revisión adicional.",
+      "highlightSuccess": "Elemento \"{selector}\" resaltado en la pestaña abierta.",
+      "highlightNotFound": "No se encontró ese elemento en ninguna pestaña abierta de este origen."
+    },
+    "profiles": {
+      "intro": "Los perfiles son ajustes configurables de usabilidad (no diagnósticos médicos). Guarda tu configuración actual o personaliza cualquier perfil integrado.",
+      "createButton": "Crear Perfil Personalizado",
+      "editDialogTitle": "Editar Perfil: {name}",
+      "createDialogTitle": "Crear Perfil Personalizado",
+      "dialogDesc": "Personaliza el nombre, descripción y ajustes guardados del perfil.",
+      "nameLabel": "Nombre del Perfil",
+      "namePlaceholder": "ej., Lectura Nocturna",
+      "descLabel": "Descripción",
+      "descPlaceholder": "Describe cuándo prefieres usar este perfil…",
+      "defaultCustomDesc": "Perfil personalizado guardado desde la configuración actual.",
+      "overwriteSwitch": "Sobrescribir los ajustes del perfil con mi configuración actual",
+      "saveButton": "Guardar Perfil",
+      "nameRequired": "El nombre del perfil es obligatorio.",
+      "saveFailed": "No se pudo guardar el perfil.",
+      "importButton": "Importar perfil JSON",
+      "exportedSingleMsg": "Perfil \"{name}\" exportado (sin orígenes de sitios).",
+      "importedSingleMsg": "Perfil personalizado \"{name}\" importado.",
+      "importFailed": "No se pudo importar el JSON del perfil."
+    },
+    "exceptions": {
+      "privacyTitle": "Almacenamiento Solo por Origen",
+      "privacyBody": "Las preferencias se guardan estrictamente por origen (como https://example.com). Las rutas y parámetros de consulta se eliminan automáticamente.",
+      "addTitle": "Añadir Excepción o Perfil por Sitio",
+      "originLabel": "Origen del Sitio Web",
+      "originPlaceholder": "https://example.com",
+      "originInvalid": "Introduce un dominio u origen válido (por ejemplo, https://example.com).",
+      "siteProfileLabel": "Perfil del Sitio (Opcional)",
+      "useGlobalProfile": "Usar Perfil Global Activo",
+      "enableOnSite": "Activar Accessify en este sitio web",
+      "enableOnSiteDesc": "Desactívalo para pausar Accessify completamente en este origen.",
+      "saveRule": "Guardar Regla del Sitio",
+      "configuredTitle": "Preferencias de Sitios Configuradas ({count})",
+      "empty": "No hay excepciones configuradas. Los ajustes globales aplican a todos los sitios.",
+      "profileBadge": "Perfil: {name}",
+      "disabledRulesBadge": "{count} reglas desactivadas",
+      "disabledRulesSummary": "Reglas de reparación desactivadas por sitio ({count})"
+    },
+    "privacy": {
+      "languageTitle": "Idioma de la Interfaz",
+      "languageDesc": "Elige el idioma para el popup, configuración, bienvenida y barra flotante de Accessify.",
+      "guaranteesTitle": "Garantías de Privacidad por Diseño",
+      "guaranteesDesc": "Accessify funciona 100% localmente en tu navegador sin cuentas ni servidores.",
+      "bullet1": "Cero recopilación de historial y cero analíticas o telemetría.",
+      "bullet2": "Ningún contenido de página ni formulario sale de tu dispositivo.",
+      "bullet3": "Las excepciones solo guardan orígenes (nunca rutas ni tokens).",
+      "bullet4": "Los permisos siguen el principio de mínimo privilegio: storage y activeTab.",
+      "bullet5": "Versión del esquema de ajustes: v{version}.",
+      "reportStorageTitle": "Almacenamiento Local de Informes",
+      "storeLocally": "Guardar Informes de Análisis Localmente",
+      "storeLocallyDesc": "Almacena resúmenes recientes en este dispositivo para revisarlos en Informes.",
+      "maxReports": "Máximo de Informes Guardados",
+      "sitesCount": "{count} sitios",
+      "backupTitle": "Respaldo, Restauración y Restablecimiento",
+      "exportJson": "Exportar Ajustes JSON",
+      "importJson": "Importar Ajustes JSON",
+      "resetDefaults": "Restablecer Valores Predeterminados",
+      "deleteAllData": "Eliminar Todos los Datos Locales",
+      "exportedMsg": "Ajustes JSON exportados (solo preferencias y reglas de origen).",
+      "importedMsg": "Ajustes importados correctamente ({profilesCount} perfiles, {sitesCount} preferencias de sitios).",
+      "invalidImport": "Archivo de importación inválido: {reason}",
+      "invalidImportGeneric": "Archivo de importación inválido.",
+      "resetMsg": "Todos los ajustes fueron restablecidos.",
+      "clearedMsg": "Se eliminaron todos los ajustes locales, perfiles personalizados, excepciones e informes.",
+      "confirmResetTitle": "¿Restablecer todos los ajustes predeterminados?",
+      "confirmResetBody": "Tus ajustes visuales, de lectura, teclado y reparación volverán a sus valores predeterminados. Los perfiles y reglas por sitio se conservarán.",
+      "confirmDeleteTitle": "¿Eliminar todos los datos locales de Accessify?",
+      "confirmDeleteBody": "Esto eliminará permanentemente todos los ajustes, perfiles personalizados, excepciones de sitios web e informes locales de este navegador.",
+      "importTooLarge": "El archivo de importación es demasiado grande (máximo 1 MB).",
+      "inspectorTitle": "Inspector de datos locales y permisos",
+      "inspectorDesc": "Inspecciona el uso real de almacenamiento local y los permisos concedidos.",
+      "inspectorRefresh": "Actualizar",
+      "storageBytes": "Almacenamiento usado",
+      "storedRecords": "Registros guardados",
+      "storedRecordsValue": "{profiles} perfiles · {sites} sitios · {reports} informes",
+      "historyEntries": "Historial guardado",
+      "grantedPermissions": "Permisos concedidos",
+      "permissionsExplainer": "Accessify solicita únicamente \"storage\" (preferencias locales) y \"activeTab\" (inspección bajo demanda). Sin servidores externos ni rastreo."
+    }
+  }
+}

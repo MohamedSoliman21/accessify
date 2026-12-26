@@ -1,0 +1,723 @@
+{
+  "common": {
+    "appName": "Accessify",
+    "tagline": "通用网页无障碍助手",
+    "language": "语言",
+    "back": "上一步",
+    "continue": "继续",
+    "cancel": "取消",
+    "close": "关闭",
+    "save": "保存",
+    "edit": "编辑",
+    "delete": "删除",
+    "remove": "移除",
+    "enable": "启用",
+    "disable": "禁用",
+    "enabled": "已启用",
+    "disabled": "已禁用",
+    "paused": "已暂停",
+    "active": "运行中",
+    "on": "开",
+    "off": "关",
+    "default": "默认",
+    "loading": "正在加载本地无障碍设置…",
+    "loadingShort": "正在加载偏好设置…",
+    "skipToMain": "跳转到主要内容"
+  },
+  "themes": {
+    "default": "网站默认",
+    "high-contrast": "高对比度",
+    "dark": "深色模式",
+    "light": "浅色模式",
+    "system": "系统主题",
+    "followSystem": "跟随系统主题",
+    "sepia": "暖棕护眼（低眩光）",
+    "warm-dark": "柔和暖色深色"
+  },
+  "fonts": {
+    "default": "网站默认",
+    "system-sans": "清晰系统无衬线字体",
+    "atkinson": "Atkinson Hyperlegible（备用 Verdana）",
+    "lexend": "Lexend（备用 Segoe UI）",
+    "verdana": "Verdana",
+    "georgia": "Georgia 衬线体",
+    "opendyslexic": "OpenDyslexic（已安装时使用，含无障碍回退）"
+  },
+  "colorFilters": {
+    "none": "无",
+    "protanopia": "红色盲辅助（Protanopia）",
+    "deuteranopia": "绿色盲辅助（Deuteranopia）",
+    "tritanopia": "蓝黄色盲辅助（Tritanopia）"
+  },
+  "positions": {
+    "bottom-right": "右下角",
+    "bottom-left": "左下角",
+    "top-right": "右上角",
+    "top-left": "左上角"
+  },
+  "profiles": {
+    "badges": {
+      "builtIn": "内置",
+      "custom": "自定义",
+      "active": "当前使用"
+    },
+    "actions": {
+      "apply": "应用预设",
+      "reapply": "重新应用",
+      "resetDefault": "恢复默认",
+      "exportJson": "导出 JSON"
+    },
+    "builtIn": {
+      "general": {
+        "name": "通用",
+        "description": "均衡的日常预设，提供清晰键盘焦点、跳转链接和安全的自动无障碍修复。"
+      },
+      "low-vision": {
+        "name": "低视力",
+        "description": "放大字体、高对比度配色、高亮链接和按钮、更强焦点边框及大号指针。"
+      },
+      "reading": {
+        "name": "阅读舒适",
+        "description": "舒适字体缩放、宽松行距、最佳阅读列宽、阅读标尺和阅读进度条。"
+      },
+      "dyslexia-friendly": {
+        "name": "阅读障碍友好",
+        "description": "清晰字间距与词间距、友好字体、阅读标尺及柔和背景。"
+      },
+      "focus": {
+        "name": "专注模式",
+        "description": "减少视觉干扰、暂停动画、突出核心内容并启用阅读专注提示。"
+      },
+      "motor-support": {
+        "name": "行动辅助",
+        "description": "更大的点击目标、增加控件间距、点击目标高亮和增强键盘导航。"
+      },
+      "custom": {
+        "name": "自定义",
+        "description": "您的个人工作区预设，可自由组合视觉、阅读、键盘、认知和行动设置。"
+      }
+    }
+  },
+  "components": {
+    "dialog": {
+      "closeAria": "关闭对话框",
+      "close": "关闭"
+    },
+    "issueCard": {
+      "wcag": "WCAG {level}",
+      "sc": "SC {criterion}",
+      "repaired": "已修复",
+      "recommendation": "建议：",
+      "document": "（文档）",
+      "manualVerification": "建议人工核查",
+      "severity": {
+        "critical": "严重",
+        "serious": "重要",
+        "moderate": "中等",
+        "minor": "轻微"
+      },
+      "repairability": {
+        "automatic": "自动",
+        "assisted": "辅助",
+        "manual": "手动"
+      },
+      "highlightOnPage": "在页面中高亮"
+    }
+  },
+  "shortcuts": {
+    "toolbar": {
+      "title": "切换悬浮工具栏",
+      "description": "在任意网页显示或隐藏快捷无障碍工具栏。",
+      "short": "显示或隐藏悬浮无障碍工具栏"
+    },
+    "site": {
+      "title": "启用 / 暂停当前网站",
+      "description": "快速切换当前网站的 Accessify 状态，不影响其他网站。",
+      "short": "在当前网站启用或禁用 Accessify"
+    },
+    "scan": {
+      "title": "运行无障碍扫描",
+      "description": "检查当前页面常见的 WCAG 2.2 无障碍障碍。",
+      "short": "在当前页面运行 WCAG 2.2 无障碍扫描"
+    },
+    "tts": {
+      "title": "朗读页面",
+      "description": "启动或停止本地文本朗读并同步高亮句子。",
+      "short": "开始或停止文本朗读"
+    },
+    "main": {
+      "short": "焦点跳转到主要内容"
+    },
+    "headingsLandmarks": {
+      "short": "跳转到下一个标题 / 地标区域"
+    },
+    "quickJump": {
+      "short": "打开快速跳转对话框"
+    }
+  },
+  "onboarding": {
+    "subtitle": "通用网页无障碍初始设置",
+    "skip": "跳过设置",
+    "stepProgress": "第 {current} 步，共 {total} 步：{label}",
+    "steps": {
+      "welcome": "欢迎",
+      "profile": "预设",
+      "customize": "自定义",
+      "shortcuts": "快捷键"
+    },
+    "welcome": {
+      "badge": "100% 本地与隐私保护",
+      "title": "让每个网站都更舒适易读、轻松浏览",
+      "body": "Accessify 完全在您的设备上根据视觉、阅读、认知与行动偏好优化网页。所有调整均无损且可随时一键撤销。",
+      "pillars": {
+        "comfort": {
+          "title": "个性化舒适体验",
+          "body": "全局或按网站调整字体、高对比度主题、阅读标尺与焦点指示器。"
+        },
+        "repairs": {
+          "title": "安全自动修复",
+          "body": "自动改善低对比度、缺失焦点框与常见 WCAG 2.2 障碍，并支持一键回滚。"
+        },
+        "privacy": {
+          "title": "零追踪",
+          "body": "无需账号、无云同步、无遥测统计。所有偏好与扫描报告仅保留在浏览器本地。"
+        }
+      }
+    },
+    "profile": {
+      "title": "选择起始预设",
+      "body": "选择最符合您浏览习惯的预设，下一步可以继续微调，也可随时切换。",
+      "selected": "已选",
+      "active": "当前预设",
+      "select": "选择预设"
+    },
+    "customize": {
+      "title": "微调默认偏好",
+      "body": "调整核心选项并实时预览显示效果，更改会自动保存。",
+      "cardTitle": "快捷偏好",
+      "cardSubtitle": "除非针对单个网站单独覆盖，否则适用于所有网站。",
+      "fontSize": "文字大小缩放",
+      "fontSizeDesc": "缩放页面字体以获得更轻松的阅读体验。",
+      "theme": "视觉主题",
+      "themeDesc": "覆盖页面对比度和配色方案。",
+      "toolbar": "显示悬浮工具栏",
+      "toolbarDesc": "在网页上保留紧凑的无障碍快捷工具栏。",
+      "toolbarPos": "工具栏位置",
+      "autoRepair": "自动应用安全修复",
+      "autoRepairDesc": "自动修复低对比度、缺失焦点环和安全的 ARIA 缺口。"
+    },
+    "preview": {
+      "label": "实时预览",
+      "heading": "示例文章标题",
+      "body": "无障碍排版与清晰对比度让网页阅读更平静、更轻松。",
+      "link": "高亮链接示例",
+      "activeProfile": "当前预设："
+    },
+    "ready": {
+      "title": "全部就绪！",
+      "body": "Accessify 已激活并准备就绪。以下是可在任意网页使用的快捷键。",
+      "openSettings": "打开完整设置",
+      "finish": "完成并开始浏览"
+    }
+  },
+  "popup": {
+    "enableGloballyAria": "全局启用 Accessify",
+    "status": {
+      "sectionAria": "当前网站无障碍状态",
+      "currentWebsite": "当前网站",
+      "checkingTab": "正在检查当前标签页…",
+      "disableOnSite": "在此站禁用",
+      "enableOnSite": "在此站启用",
+      "improvementsApplied": "已应用优化",
+      "scanStatus": "扫描状态",
+      "scanning": "扫描中…",
+      "issuesCount": "{count} 个问题",
+      "notScanned": "未扫描",
+      "restricted": "受限页面",
+      "criticalCount": "{count} 严重",
+      "seriousCount": "{count} 重要",
+      "moderateCount": "{count} 中等",
+      "viewReport": "查看报告",
+      "restrictedAlert": "扩展无法修改浏览器内部页面，请打开任意网站以使用页面控制。",
+      "scanPage": "扫描页面",
+      "resetPage": "重置页面"
+    },
+    "profile": {
+      "sectionAria": "无障碍预设",
+      "label": "当前无障碍预设"
+    },
+    "quickControls": {
+      "sectionAria": "无障碍快捷控制",
+      "heading": "快捷控制",
+      "textSize": "文字大小",
+      "theme": "色彩与对比度主题",
+      "highlightLinks": "高亮链接",
+      "reduceAnimations": "减少动画",
+      "readingRuler": "阅读标尺",
+      "autoSafeRepairs": "安全自动修复",
+      "readAloud": "朗读页面",
+      "stopReading": "停止朗读",
+      "readingMode": "阅读模式"
+    },
+    "footer": {
+      "toggleToolbar": "切换工具栏",
+      "showToolbar": "显示工具栏",
+      "fullSettings": "完整设置",
+      "privacyNote": "本地优先 · 零浏览历史收集"
+    }
+  },
+  "toolbar": {
+    "title": "Accessify 工具栏",
+    "regionAria": "Accessify 无障碍工具栏",
+    "openAria": "打开 Accessify 无障碍工具栏",
+    "disabledSuffix": "{origin}（已禁用）",
+    "hide": "隐藏",
+    "hideAria": "隐藏工具栏",
+    "close": "关闭",
+    "closeAria": "关闭工具栏面板",
+    "sections": {
+      "profilePosition": "预设与位置",
+      "quickControls": "快捷控制",
+      "pageAccessibility": "页面无障碍"
+    },
+    "labels": {
+      "activePreset": "当前预设",
+      "toolbarPosition": "工具栏位置",
+      "textSize": "文字大小：{scale}%",
+      "repairsApplied": "已应用 {count} 项修复",
+      "lastScan": "上次扫描：发现 {total} 个问题（{critical} 严重，{serious} 重要）。",
+      "assistedSuggestions": "辅助建议（{count}）",
+      "reviewAppliedRepairs": "查看已应用的修复 ({count})"
+    },
+    "buttons": {
+      "highContrast": "高对比度",
+      "highlightLinks": "高亮链接",
+      "reduceMotion": "减少动效",
+      "readingRuler": "阅读标尺",
+      "readingMode": "阅读模式",
+      "readAloud": "朗读页面",
+      "stopReading": "停止朗读",
+      "scanPage": "扫描页面",
+      "scanning": "扫描中…",
+      "applySuggestion": "应用建议",
+      "resetPage": "重置页面",
+      "enableOnSite": "在此站启用",
+      "disableOnSite": "在此站禁用",
+      "fullSettings": "完整设置",
+      "decreaseTextSize": "缩小字体大小",
+      "resetTextSize": "将字体大小重置为 100%",
+      "increaseTextSize": "放大字体大小",
+      "undoRepair": "撤销修复",
+      "quickJump": "快速跳转"
+    },
+    "announcements": {
+      "scanComplete": "无障碍扫描已完成",
+      "appliedSuggestion": "已应用建议：{description}",
+      "pageReset": "已重置本页所有 Accessify 修改",
+      "repairUndone": "已撤销无障碍修复"
+    }
+  },
+  "options": {
+    "sidebar": {
+      "subtitle": "无障碍设置",
+      "navAria": "Accessify 设置分区",
+      "setupGuide": "重新运行引导"
+    },
+    "storageError": "存储错误",
+    "sections": {
+      "overview": {
+        "label": "概览",
+        "subtitle": "运行状态、当前预设、悬浮工具栏与快捷键"
+      },
+      "visual": {
+        "label": "视觉无障碍",
+        "subtitle": "字体、间距、对比度主题、色觉滤镜与高亮"
+      },
+      "reading": {
+        "label": "阅读无障碍",
+        "subtitle": "语音朗读、阅读标尺、阅读模式与阅读进度"
+      },
+      "keyboard": {
+        "label": "键盘导航",
+        "subtitle": "焦点可见性、跳转链接、快捷键与结构辅助"
+      },
+      "screenReader": {
+        "label": "屏幕阅读器辅助",
+        "subtitle": "可访问名称、ARIA 校验、地标与实时播报"
+      },
+      "cognitive": {
+        "label": "认知无障碍",
+        "subtitle": "减少干扰、减弱动效、专注阅读与术语解释"
+      },
+      "motor": {
+        "label": "行动无障碍",
+        "subtitle": "更大点击目标、控件间距、点击高亮与悬停点击"
+      },
+      "repairs": {
+        "label": "自动修复",
+        "subtitle": "保守规则配置、置信度阈值与回滚安全"
+      },
+      "reports": {
+        "label": "无障碍报告",
+        "subtitle": "WCAG 2.2 自动扫描报告、筛选、导出与人工清单"
+      },
+      "profiles": {
+        "label": "预设管理",
+        "subtitle": "内置与自定义无障碍预设"
+      },
+      "exceptions": {
+        "label": "网站例外",
+        "subtitle": "按来源作用域启用及每站独立预设"
+      },
+      "privacy": {
+        "label": "隐私与设置",
+        "subtitle": "本地隐私保障、导入导出与数据管理"
+      }
+    },
+    "overview": {
+      "statusCard": "状态",
+      "activePresetLabel": "当前预设：",
+      "savedReportsCard": "已保存扫描报告",
+      "viewReportsLink": "查看无障碍报告",
+      "overridesCard": "网站覆盖规则",
+      "manageExceptionsLink": "管理网站例外",
+      "coreControlsTitle": "核心扩展控制",
+      "coreControlsDesc": "全局控制 Accessify、切换无障碍预设并配置页面悬浮工具栏。",
+      "enableGlobally": "全局启用 Accessify",
+      "enableGloballyDesc": "在所有可检查网站上应用您的设置和安全修复。",
+      "activeProfile": "当前无障碍预设",
+      "activeProfileDesc": "预设为可配置的易用性方案，而非医疗诊断。",
+      "showToolbar": "显示悬浮无障碍工具栏",
+      "showToolbarDesc": "在网页中注入隔离的 Shadow DOM 快捷工具栏。",
+      "toolbarPosition": "悬浮工具栏位置",
+      "shortcutsTitle": "键盘快捷键",
+      "shortcutsDesc": "您也可以在浏览器的扩展快捷键设置中自定义快捷键。"
+    },
+    "visual": {
+      "typographyTitle": "排版与间距",
+      "typographyDesc": "提升阅读清晰度，同时不干扰代码编辑器、数学公式或画布元素。",
+      "fontSize": "字体大小缩放",
+      "fontSizeDesc": "按 80% 至 200% 比例缩放页面文字。",
+      "fontFamily": "字体系列",
+      "fontFamilyDesc": "仅使用本地字体，绝不加载外部字体追踪脚本。",
+      "lineHeight": "行高",
+      "letterSpacing": "字间距",
+      "wordSpacing": "词间距",
+      "readingWidth": "阅读列宽",
+      "readingWidthDesc": "设为 0 保持网站默认宽度，或选择每行 55–100 字符。",
+      "colorTitle": "色彩、对比度与色觉滤镜",
+      "colorDesc": "自定义界面主题、灰度强度和色觉增强滤镜。",
+      "colorTheme": "色彩主题",
+      "grayscale": "灰度强度",
+      "colorFilter": "色觉滤镜",
+      "highlightsTitle": "交互高亮与背景",
+      "highlightLinks": "高亮超链接",
+      "highlightLinksDesc": "为所有链接添加高对比度下划线和柔和边框。",
+      "highlightButtons": "高亮按钮",
+      "highlightButtonsDesc": "突出可点击按钮和 ARIA 按钮控件。",
+      "focusIndicators": "清晰焦点指示器",
+      "focusIndicatorsDesc": "确保键盘导航时显示双环高对比度焦点轮廓。",
+      "largerCursor": "大号指针光标",
+      "largerCursorDesc": "在网页内显示更大、更高对比度的光标。",
+      "simplifyBackground": "简化背景",
+      "simplifyBackgroundDesc": "移除干扰性的背景图和模糊效果。",
+      "resetButton": "重置视觉设置",
+      "paragraphSpacing": "段落间距 (WCAG 1.4.12)",
+      "paragraphSpacingDesc": "在段落、列表项和引用块下方增加间距，不影响代码或数学公式。",
+      "forceLeftAlign": "取消两端对齐（起始边对齐）",
+      "forceLeftAlignDesc": "将正文对齐到阅读起始边（LTR 左对齐，RTL 右对齐），消除不规则词距。"
+    },
+    "reading": {
+      "defaultVoice": "浏览器默认语音",
+      "ttsUnavailableTitle": "Web Speech API 不可用",
+      "ttsUnavailableBody": "当前浏览器未提供 Web Speech API，阅读标尺、阅读模式和排版功能仍可正常使用。",
+      "ttsTitle": "文本朗读（Web Speech API）",
+      "ttsDesc": "使用浏览器内置语音合成在本地朗读选中文本或主要内容。",
+      "ttsEnable": "启用语音朗读控制",
+      "speechSpeed": "朗读语速",
+      "preferredVoice": "首选语音",
+      "highlightSentence": "高亮当前句子",
+      "highlightParagraph": "高亮当前段落",
+      "rulerSectionTitle": "阅读标尺、阅读模式与进度",
+      "readingRuler": "阅读标尺",
+      "readingRulerDesc": "显示跟随指针与焦点的半透明水平阅读引导条。",
+      "rulerHeight": "阅读标尺高度",
+      "rulerOpacity": "阅读标尺透明度",
+      "readingProgress": "阅读进度条",
+      "readingProgressDesc": "在页面顶部边缘显示柔和的滚动阅读进度。",
+      "autoReadingMode": "自动开启无干扰阅读模式",
+      "autoReadingModeDesc": "始终保留一键返回原始页面的入口。",
+      "lineWidth": "阅读模式行宽",
+      "ttsClickToRead": "点击段落朗读",
+      "ttsClickToReadDesc": "点击任意正文段落或标题即可从该处开始朗读（自动跳过链接、按钮与表单）。",
+      "rulerMode": "阅读辅助线样式",
+      "rulerModeDesc": "选择半透明高亮条或周围变暗的聚焦阅读遮罩。",
+      "rulerModeHighlight": "高亮条",
+      "rulerModeMask": "聚焦遮罩窗口"
+    },
+    "keyboard": {
+      "title": "键盘导航与焦点辅助",
+      "desc": "增强焦点可见性与地标跳转，同时保持网站原有键盘行为。",
+      "enhancedFocus": "增强焦点指示器",
+      "enhancedFocusDesc": "为获得焦点的元素应用高对比度双环轮廓。",
+      "skipToMain": "跳转到主要内容链接",
+      "skipToMainDesc": "当网站缺少跳转链接时自动添加无障碍跳转入口。",
+      "highlightFocusable": "高亮可聚焦元素",
+      "highlightFocusableDesc": "描边标示页面上可通过键盘访问的交互控件。",
+      "shortcuts": "页内地标与标题快捷键",
+      "shortcutsDesc": "Alt+Shift+M（主要内容）、Alt+Shift+H（下一标题）、Alt+Shift+L（下一地标），绝不干扰文本输入。",
+      "improveStructure": "改进结构不良的交互控件",
+      "improveStructureDesc": "仅对明确带有交互 ARIA 角色但缺少聚焦能力的元素保守添加 tabindex='0' 和 Enter/Space 激活。",
+      "focusNotObscured": "防止焦点被遮挡 (SC 2.4.11)",
+      "focusNotObscuredDesc": "滚动键盘焦点时自动避开固定顶栏和底栏。",
+      "customShortcutsTitle": "自定义页内导航快捷键",
+      "customShortcutsDesc": "点击输入框并按下修饰键（Alt、Ctrl 或 Meta）+ 按键；按 Escape 取消。",
+      "resetShortcuts": "重置快捷键",
+      "shortcutJumpMain": "跳转到主要内容",
+      "shortcutNextHeading": "下一个标题",
+      "shortcutNextLandmark": "下一个地标区域",
+      "shortcutQuickJump": "打开快速跳转对话框",
+      "shortcutConflict": "冲突",
+      "shortcutPressKeys": "请按快捷键…"
+    },
+    "screenReader": {
+      "policyTitle": "保守的可访问命名策略",
+      "policyBody": "Accessify 绝不覆盖已有有效名称，也不从文件名编造替代文本；需要人工判断的障碍会标记为人工复核。",
+      "title": "屏幕阅读器检测与辅助",
+      "liveAnnouncements": "实时区域播报",
+      "liveAnnouncementsDesc": "向 NVDA、VoiceOver 和讲述人礼貌播报工具栏、扫描与快捷键操作。",
+      "safeAria": "安全的主地标增强",
+      "safeAriaDesc": "仅在缺失且存在唯一明确主容器时添加 role='main'。",
+      "detectMissingAlt": "检测缺失图片替代文本",
+      "detectEmptyButtons": "检测空按钮",
+      "detectUnlabeledControls": "检测无标签表单控件",
+      "detectHeadingIssues": "检测标题层级问题",
+      "detectMissingLang": "检测缺失文档语言",
+      "detectMissingLandmarks": "检测缺失地标区域",
+      "detectAriaIssues": "检测无效或损坏的 ARIA 用法",
+      "verbosity": "播报详细程度",
+      "verbosityDesc": "控制 Accessify 向屏幕阅读器实时区域发送的提示信息量。",
+      "verbosityMinimal": "精简（仅关键提示与警报）",
+      "verbosityStandard": "标准（平衡）",
+      "verbosityDetailed": "详细（完整上下文）",
+      "accNameInspector": "无障碍名称检查浮窗",
+      "accNameInspectorDesc": "悬停或聚焦控件时显示 AccName 计算优先级详情（按 Esc 隐藏）。"
+    },
+    "cognitive": {
+      "policyTitle": "始终保留原始内容",
+      "policyBody": "Accessify 绝不静默改写法律、金融、医疗或交易信息；阅读视图和术语说明与原文并存并支持一键返回。",
+      "title": "认知与专注无障碍",
+      "reduceAnimations": "减少动画与动效",
+      "reduceAnimationsDesc": "暂停页面中的 CSS 动画与平滑滚动过渡。",
+      "reduceDistractions": "减少视觉干扰",
+      "reduceDistractionsDesc": "弱化侧边栏和推广区域，悬停或聚焦时恢复显示。",
+      "hideDecorative": "隐藏装饰性非语义元素",
+      "highlightImportant": "高亮重要内容",
+      "highlightImportantDesc": "突出正文中的主要标题与引用块。",
+      "readingFocus": "阅读专注模式",
+      "readingFocusDesc": "悬停或聚焦某段落时轻柔淡化周围段落。",
+      "breakLongText": "长文本分段易读",
+      "breakLongTextDesc": "为较长段落增加舒适间距和细微分隔线。",
+      "terminologyHelper": "本地通俗术语解释",
+      "terminologyHelperDesc": "在阅读模式内离线显示技术术语的通俗解释。",
+      "simplifiedReading": "默认启用简化阅读模式"
+    },
+    "motor": {
+      "limitationsTitle": "浏览器与操作系统限制",
+      "limitationsBody": "浏览器扩展可以放大网页点击目标、增加间距、高亮点击区域并在网页内触发悬停点击，但无法控制系统级指针速度、浏览器原生菜单或跨域 iframe。",
+      "title": "行动与指针辅助",
+      "largerTargets": "放大交互目标",
+      "largerTargetsDesc": "增大按钮、链接和表单控件的最小点击尺寸。",
+      "minTargetSize": "最小目标尺寸",
+      "increasedSpacing": "增加控件间距",
+      "increasedSpacingDesc": "在相邻交互元素之间增加外边距。",
+      "clickHighlight": "点击目标高亮",
+      "clickHighlightDesc": "在当前悬停目标周围绘制清晰虚线框。",
+      "dwellClick": "悬停点击辅助",
+      "dwellClickDesc": "指针稳定悬停在交互控件上达到设定时间后自动触发点击。",
+      "dwellDelay": "悬停点击延迟",
+      "pointerAssistance": "指针悬停辅助",
+      "extendedTiming": "延长交互时间提示",
+      "extendedTimingDesc": "在页面脚本允许时帮助保持短暂提示可见。"
+    },
+    "repairs": {
+      "ownershipTitle": "安全、可验证、可回滚的修复所有权",
+      "ownershipBody": "每项自动修复都会记录原始 DOM 状态并在应用后立即验证；验证失败将自动回滚，绝不覆盖网站后续更改。",
+      "policyTitle": "修复引擎策略",
+      "enableEngine": "启用自动修复引擎",
+      "enableEngineDesc": "通过防抖 MutationObserver 增量检查动态 DOM 更新。",
+      "autoApply": "自动应用高置信度安全修复",
+      "autoApplyDesc": "禁用后，自动候选修复将进入人工审核队列。",
+      "showAssisted": "在工具栏显示辅助建议",
+      "showAssistedDesc": "展示需要用户明确确认的中等置信度改进。",
+      "minConfidence": "自动修复最低置信度阈值",
+      "minConfidenceDesc": "仅自动应用达到或超过此置信度的安全修复。",
+      "rulesTitle": "单项修复规则（11 条内置规则）",
+      "rulesDesc": "独立启用或禁用每条保守无障碍规则。",
+      "wcagBadge": "WCAG {wcag}",
+      "rules": {
+        "missing-image-alt": {
+          "name": "缺失图片替代文本",
+          "summary": "自动为纯装饰图标添加 alt=\"\"，并标记内容图片供人工编写替代文本。"
+        },
+        "empty-button": {
+          "name": "空按钮检测",
+          "summary": "仅在存在明确提示或图标元数据时补充 aria-label。"
+        },
+        "missing-form-label": {
+          "name": "缺失表单控件标签",
+          "summary": "仅在无现有标签时保守从占位符或相邻文本推导 aria-label。"
+        },
+        "low-contrast": {
+          "name": "文字色彩对比度不足",
+          "summary": "在纯色背景上计算保留色相的最小前景对比度调整并验证 WCAG AA。"
+        },
+        "missing-focus-indicator": {
+          "name": "缺失焦点指示器",
+          "summary": "检测隐藏焦点轮廓的控件并恢复可回滚的高可见度轮廓。"
+        },
+        "inadequate-text-size": {
+          "name": "过小文字辅助",
+          "summary": "将小于 12px 的正文提升至 14px，排除代码编辑器与数学公式。"
+        },
+        "missing-document-lang": {
+          "name": "缺失文档语言",
+          "summary": "从页面显式元数据自动设置 <html lang>，或在辅助模式建议浏览器语言。"
+        },
+        "heading-hierarchy": {
+          "name": "标题层级检测",
+          "summary": "检测缺失 <h1> 和跳级标题，不破坏原始 HTML 标签。"
+        },
+        "unclear-interactive-element": {
+          "name": "交互元素键盘访问",
+          "summary": "为缺少键盘访问的显式 ARIA 交互角色补充 tabindex=\"0\" 与 Enter/Space 激活。"
+        },
+        "reduced-motion": {
+          "name": "减弱动效改进",
+          "summary": "可逆地暂停无限循环的 CSS 动画与 <marquee> 滚动元素。"
+        },
+        "target-size-minimum": {
+          "name": "最小点击目标尺寸（辅助）",
+          "summary": "为小于 24×24px 的独立控件提供可选的最小目标扩展（不影响行内文本链接）。"
+        }
+      }
+    },
+    "reports": {
+      "disclaimerTitle": "自动扫描范围与 WCAG 声明",
+      "disclaimerBody": "自动检查可发现符合 WCAG 2.2 标准的常见无障碍障碍，但无法验证所有人工可用性要求，也不构成官方合规认证。人工键盘、读屏与认知评审仍然必不可少。",
+      "emptyTitle": "暂无扫描报告",
+      "emptyBody": "打开任意网站并点击弹出窗口或悬浮工具栏中的「扫描页面」，即可在本地生成 axe-core + WCAG 2.2 报告。",
+      "storedTitle": "已保存本地报告（{count}）",
+      "storedDesc": "选择已扫描的网站来源以查看发现的问题和人工核查项。",
+      "exportJson": "导出 JSON",
+      "exportMarkdown": "导出 Markdown",
+      "clearReports": "清空报告",
+      "scannedOrigin": "已扫描来源",
+      "originOption": "{origin}（{count} 个问题）",
+      "filterSeverity": "按严重度筛选",
+      "allSeverities": "全部严重度",
+      "filterRepairability": "按修复方式筛选",
+      "allCategories": "全部分类",
+      "totalDetected": "共发现",
+      "appliedRepairs": "已修复",
+      "unresolved": "未解决",
+      "scanDuration": "扫描耗时",
+      "boundariesTitle": "检测到的检查边界",
+      "detectedIssuesAria": "发现的无障碍问题",
+      "detectedIssuesTitle": "发现的问题（{count}）",
+      "noMatchingIssues": "没有符合当前筛选条件的问题。",
+      "manualChecklistTitle": "人工核查清单",
+      "manualChecklistDesc": "配合自动扫描进行全面 WCAG 2.2 评审所需的人工检查项。",
+      "needsReview": "需要人工复核",
+      "passedChecks": "已通过检查",
+      "clearConfirmTitle": "清除所有已保存的扫描报告？",
+      "clearConfirmBody": "这将移除此浏览器中本地存储的所有无障碍报告，您的设置和配置文件不会受到影响。",
+      "tabsAria": "报告结果分类",
+      "tabViolations": "已确认违规 ({count})",
+      "tabNeedsReview": "待复核 ({count})",
+      "tabManual": "人工核查清单 ({count})",
+      "noNeedsReview": "本次扫描未报告需要额外复核的项目。",
+      "highlightSuccess": "已在打开的标签页中高亮元素“{selector}”。",
+      "highlightNotFound": "未在该来源的已打开标签页中找到该元素。"
+    },
+    "profiles": {
+      "intro": "预设为可配置的易用性组合（非医疗诊断）。可将当前配置保存为复用预设，或调整任意内置预设。",
+      "createButton": "创建自定义预设",
+      "editDialogTitle": "编辑预设：{name}",
+      "createDialogTitle": "创建自定义预设",
+      "dialogDesc": "自定义预设名称、描述和保存的设置快照。",
+      "nameLabel": "预设名称",
+      "namePlaceholder": "例如：夜间阅读",
+      "descLabel": "描述",
+      "descPlaceholder": "说明您偏好在什么场景下使用此预设…",
+      "defaultCustomDesc": "基于当前设置保存的自定义无障碍预设。",
+      "overwriteSwitch": "使用我当前的活动设置覆盖此预设",
+      "saveButton": "保存预设",
+      "nameRequired": "请输入预设名称。",
+      "saveFailed": "无法保存预设。",
+      "importButton": "导入配置 JSON",
+      "exportedSingleMsg": "已导出配置“{name}”（不含任何网站来源）。",
+      "importedSingleMsg": "已导入自定义配置“{name}”。",
+      "importFailed": "无法导入配置 JSON 文件。"
+    },
+    "exceptions": {
+      "privacyTitle": "仅按来源存储以保护隐私",
+      "privacyBody": "网站偏好仅按来源保存（例如 https://example.com），路径和查询参数会自动剥离，绝不保存。",
+      "addTitle": "添加网站例外或站点专用预设",
+      "originLabel": "网站来源",
+      "originPlaceholder": "https://example.com",
+      "originInvalid": "请输入有效的网站域名或来源（例如 https://example.com）。",
+      "siteProfileLabel": "站点专用预设（可选）",
+      "useGlobalProfile": "使用全局活动预设",
+      "enableOnSite": "在此网站启用 Accessify",
+      "enableOnSiteDesc": "关闭后将在此来源上完全停用 Accessify。",
+      "saveRule": "保存网站规则",
+      "configuredTitle": "已配置的网站偏好（{count}）",
+      "empty": "未配置单站例外，当前全局设置适用于所有可检查网站。",
+      "profileBadge": "预设：{name}",
+      "disabledRulesBadge": "已禁用 {count} 条规则",
+      "disabledRulesSummary": "此站点禁用的修复规则 ({count})"
+    },
+    "privacy": {
+      "languageTitle": "显示语言",
+      "languageDesc": "选择 Accessify 弹窗、设置、引导和悬浮工具栏的界面语言。",
+      "guaranteesTitle": "隐私优先设计保障",
+      "guaranteesDesc": "Accessify 100% 在本地浏览器运行，无需账号或后端服务。",
+      "bullet1": "默认零浏览历史收集，零分析与遥测。",
+      "bullet2": "页面内容与表单数据绝不通过网络发送。",
+      "bullet3": "网站覆盖仅保存来源（从不保存路径、参数或令牌）。",
+      "bullet4": "权限遵循最小权限原则：仅使用 storage 和 activeTab。",
+      "bullet5": "设置架构版本：v{version}。",
+      "reportStorageTitle": "本地报告存储",
+      "storeLocally": "在本地保存无障碍扫描报告",
+      "storeLocallyDesc": "在设备上缓存近期扫描摘要，便于在报告页面查看。",
+      "maxReports": "最大保存报告数",
+      "sitesCount": "{count} 个网站",
+      "backupTitle": "备份、恢复与重置",
+      "exportJson": "导出设置 JSON",
+      "importJson": "导入设置 JSON",
+      "resetDefaults": "恢复默认设置",
+      "deleteAllData": "删除所有本地数据",
+      "exportedMsg": "已导出设置 JSON（仅包含偏好与来源规则）。",
+      "importedMsg": "成功导入设置（{profilesCount} 个预设，{sitesCount} 条网站偏好）。",
+      "invalidImport": "无效的导入文件：{reason}",
+      "invalidImportGeneric": "无效的导入文件。",
+      "resetMsg": "所有设置已恢复为默认值。",
+      "clearedMsg": "已删除所有本地设置、自定义预设、例外和报告。",
+      "confirmResetTitle": "将所有设置重置为默认值？",
+      "confirmResetBody": "您的视觉、阅读、键盘和修复设置将恢复为默认值，已保存的配置文件和网站规则将会保留。",
+      "confirmDeleteTitle": "删除所有本地 Accessify 数据？",
+      "confirmDeleteBody": "这将永久删除此浏览器中的所有设置、自定义配置文件、网站例外和本地扫描报告。",
+      "importTooLarge": "导入文件过大（最大 1 MB）。",
+      "inspectorTitle": "本地数据与权限检查器",
+      "inspectorDesc": "实时查看本机存储占用以及已授予的浏览器权限。",
+      "inspectorRefresh": "刷新",
+      "storageBytes": "已用本地存储",
+      "storedRecords": "已存储记录",
+      "storedRecordsValue": "{profiles} 个配置 · {sites} 个站点 · {reports} 份报告",
+      "historyEntries": "已保存浏览历史",
+      "grantedPermissions": "已授予权限",
+      "permissionsExplainer": "Accessify 仅请求“storage”（本地保存偏好）和“activeTab”（按需检测），不含任何远程服务器或追踪脚本。"
+    }
+  }
+}

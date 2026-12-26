@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Accessify — ユニバーサル Web アクセシビリティ",
+    "description": "Extension full name"
+  },
+  "extShortName": {
+    "message": "Accessify",
+    "description": "Extension short name"
+  },
+  "extDescription": {
+    "message": "ローカル動作でプライバシーに配慮した Web アクセシビリティ支援。安全な復元可能改善、視覚・読書ツール、キーボード補助、WCAG 2.2 スキャンを搭載。",
+    "description": "Extension description"
+  },
+  "cmdToggleToolbar": {
+    "message": "Accessify フローティングツールバーの表示切替"
+  },
+  "cmdToggleExtension": {
+    "message": "現在のウェブサイトで Accessify を有効または無効化"
+  },
+  "cmdRunScan": {
+    "message": "現在のページでアクセシビリティスキャンを実行"
+  },
+  "cmdToggleTts": {
+    "message": "音声読み上げを開始または停止"
+  }
+}

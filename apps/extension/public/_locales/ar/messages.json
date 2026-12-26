@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Accessify — إتاحة الويب الشاملة",
+    "description": "Extension full name"
+  },
+  "extShortName": {
+    "message": "Accessify",
+    "description": "Extension short name"
+  },
+  "extDescription": {
+    "message": "مساعد إتاحة ويب محلي يحترم الخصوصية مع تحسينات آمنة وقابلة للتراجع، وأدوات بصرية وقرائية، ومساعدات لوحة المفاتيح، وفحص WCAG 2.2.",
+    "description": "Extension description"
+  },
+  "cmdToggleToolbar": {
+    "message": "إظهار أو إخفاء شريط أدوات Accessify العائم"
+  },
+  "cmdToggleExtension": {
+    "message": "تفعيل أو إيقاف Accessify على الموقع الحالي"
+  },
+  "cmdRunScan": {
+    "message": "تشغيل فحص إتاحة الوصول على الصفحة الحالية"
+  },
+  "cmdToggleTts": {
+    "message": "بدء أو إيقاف القراءة الصوتية للنص"
+  }
+}

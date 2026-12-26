@@ -1,0 +1,723 @@
+{
+  "common": {
+    "appName": "Accessify",
+    "tagline": "모두를 위한 웹 접근성",
+    "language": "언어",
+    "back": "이전",
+    "continue": "계속",
+    "cancel": "취소",
+    "close": "닫기",
+    "save": "저장",
+    "edit": "편집",
+    "delete": "삭제",
+    "remove": "제거",
+    "enable": "활성화",
+    "disable": "비활성화",
+    "enabled": "활성화됨",
+    "disabled": "비활성화됨",
+    "paused": "일시 중지됨",
+    "active": "활성",
+    "on": "켜짐",
+    "off": "꺼짐",
+    "default": "기본값",
+    "loading": "로컬 접근성 설정을 불러오는 중…",
+    "loadingShort": "설정을 불러오는 중…",
+    "skipToMain": "본문으로 건너뛰기"
+  },
+  "themes": {
+    "default": "웹사이트 기본값",
+    "high-contrast": "고대비",
+    "dark": "다크 모드",
+    "light": "라이트 모드",
+    "system": "시스템 테마",
+    "followSystem": "시스템 테마 따르기",
+    "sepia": "따뜻한 세피아 (눈부심 감소)",
+    "warm-dark": "부드러운 웜 다크"
+  },
+  "fonts": {
+    "default": "웹사이트 기본값",
+    "system-sans": "깔끔한 시스템 산세리프",
+    "atkinson": "Atkinson Hyperlegible (Verdana 대체)",
+    "lexend": "Lexend (Segoe UI 대체)",
+    "verdana": "Verdana",
+    "georgia": "Georgia 세리프",
+    "opendyslexic": "OpenDyslexic (설치된 경우, 접근성 대체 포함)"
+  },
+  "colorFilters": {
+    "none": "없음",
+    "protanopia": "적색약 보조 (Protanopia)",
+    "deuteranopia": "녹색약 보조 (Deuteranopia)",
+    "tritanopia": "청황색약 보조 (Tritanopia)"
+  },
+  "positions": {
+    "bottom-right": "오른쪽 하단",
+    "bottom-left": "왼쪽 하단",
+    "top-right": "오른쪽 상단",
+    "top-left": "왼쪽 상단"
+  },
+  "profiles": {
+    "badges": {
+      "builtIn": "기본",
+      "custom": "사용자 지정",
+      "active": "사용 중"
+    },
+    "actions": {
+      "apply": "프리셋 적용",
+      "reapply": "다시 적용",
+      "resetDefault": "기본값 복원",
+      "exportJson": "JSON 내보내기"
+    },
+    "builtIn": {
+      "general": {
+        "name": "일반",
+        "description": "선명한 키보드 포커스, 건너뛰기 링크 및 안전한 자동 접근성 복구를 제공하는 균형 잡힌 프리셋입니다."
+      },
+      "low-vision": {
+        "name": "저시력",
+        "description": "큰 글꼴, 고대비 색상, 링크 및 버튼 강조, 뚜렷한 포커스 테두리 및 큰 마우스 커서를 적용합니다."
+      },
+      "reading": {
+        "name": "읽기",
+        "description": "편안한 글자 크기, 넉넉한 줄 간격, 최적의 줄 너비, 읽기 눈금자 및 읽기 진행률 표시를 제공합니다."
+      },
+      "dyslexia-friendly": {
+        "name": "난독증 친화",
+        "description": "넓은 자간·어간·줄 간격, 난독증 친화 글꼴, 읽기 눈금자 및 차분한 배경을 적용합니다."
+      },
+      "focus": {
+        "name": "집중",
+        "description": "시각적 방해 요소를 줄이고 애니메이션을 일시 중지하며 주요 콘텐츠와 읽기 집중 모드를 활성화합니다."
+      },
+      "motor-support": {
+        "name": "운동 보조",
+        "description": "더 큰 클릭 영역, 컨트롤 간 여백 확대, 클릭 대상 강조 및 강화된 키보드 탐색을 제공합니다."
+      },
+      "custom": {
+        "name": "사용자 지정",
+        "description": "나만의 작업 프리셋입니다. 시각, 읽기, 키보드, 인지 및 운동 설정을 자유롭게 조합하세요."
+      }
+    }
+  },
+  "components": {
+    "dialog": {
+      "closeAria": "대화 상자 닫기",
+      "close": "닫기"
+    },
+    "issueCard": {
+      "wcag": "WCAG {level}",
+      "sc": "SC {criterion}",
+      "repaired": "복구됨",
+      "recommendation": "권장 사항:",
+      "document": "(문서)",
+      "manualVerification": "수동 확인 권장",
+      "severity": {
+        "critical": "심각",
+        "serious": "중요",
+        "moderate": "보통",
+        "minor": "경미"
+      },
+      "repairability": {
+        "automatic": "자동",
+        "assisted": "보조",
+        "manual": "수동"
+      },
+      "highlightOnPage": "페이지에서 강조"
+    }
+  },
+  "shortcuts": {
+    "toolbar": {
+      "title": "플로팅 도구 모음 전환",
+      "description": "모든 웹페이지에서 빠른 접근성 도구 모음을 표시하거나 숨깁니다.",
+      "short": "플로팅 접근성 도구 모음 표시/숨기기"
+    },
+    "site": {
+      "title": "현재 사이트 활성화 / 일시 중지",
+      "description": "다른 사이트에 영향을 주지 않고 현재 사이트에서만 Accessify를 전환합니다.",
+      "short": "현재 사이트에서 Accessify 활성화 또는 비활성화"
+    },
+    "scan": {
+      "title": "접근성 스캔 실행",
+      "description": "현재 페이지의 일반적인 WCAG 2.2 접근성 장벽을 검사합니다.",
+      "short": "현재 페이지에서 WCAG 2.2 스캔 실행"
+    },
+    "tts": {
+      "title": "페이지 읽어주기",
+      "description": "문장 강조 표시와 함께 로컬 음성 읽기를 시작하거나 중지합니다.",
+      "short": "텍스트 음성 읽기 시작/중지"
+    },
+    "main": {
+      "short": "본문 콘텐츠로 포커스 이동"
+    },
+    "headingsLandmarks": {
+      "short": "다음 제목 / 랜드마크로 이동"
+    },
+    "quickJump": {
+      "short": "빠른 이동 창 열기"
+    }
+  },
+  "onboarding": {
+    "subtitle": "범용 웹 접근성 초기 설정",
+    "skip": "건너뛰기",
+    "stepProgress": "{total}단계 중 {current}단계: {label}",
+    "steps": {
+      "welcome": "환영",
+      "profile": "프로필",
+      "customize": "맞춤 설정",
+      "shortcuts": "단축키"
+    },
+    "welcome": {
+      "badge": "100% 로컬 & 개인정보 보호",
+      "title": "모든 웹사이트를 편안하게 읽고 탐색하세요",
+      "body": "Accessify는 시각, 읽기, 인지 및 운동 선호도에 맞춰 기기 내에서 웹페이지를 최적화합니다. 모든 조정은 안전하며 즉시 되돌릴 수 있습니다.",
+      "pillars": {
+        "comfort": {
+          "title": "맞춤형 편안함",
+          "body": "글꼴, 고대비 테마, 읽기 눈금자 및 포커스 표시기를 전체 또는 사이트별로 조정하세요."
+        },
+        "repairs": {
+          "title": "안전한 자동 복구",
+          "body": "낮은 대비, 누락된 포커스 윤곽선, 일반 WCAG 2.2 장벽을 원클릭 복원과 함께 개선합니다."
+        },
+        "privacy": {
+          "title": "추적 제로",
+          "body": "계정, 클라우드 동기화, 원격 측정이 없습니다. 모든 설정과 보고서는 브라우저에 로컬 저장됩니다."
+        }
+      }
+    },
+    "profile": {
+      "title": "시작 프로필 선택",
+      "body": "탐색 스타일에 가장 잘 맞는 프리셋을 선택하세요. 언제든 세부 조정하거나 변경할 수 있습니다.",
+      "selected": "선택됨",
+      "active": "활성 프리셋",
+      "select": "프리셋 선택"
+    },
+    "customize": {
+      "title": "기본 설정 미세 조정",
+      "body": "핵심 옵션을 조정하고 실시간 미리보기로 확인하세요. 변경 사항은 자동 저장됩니다.",
+      "cardTitle": "빠른 설정",
+      "cardSubtitle": "사이트별 재정의가 없는 한 모든 웹사이트에 적용됩니다.",
+      "fontSize": "글자 크기 비율",
+      "fontSizeDesc": "더 편한 읽기를 위해 페이지 글꼴 크기를 조절합니다.",
+      "theme": "시각 테마",
+      "themeDesc": "페이지 대비와 색상 구성을 변경합니다.",
+      "toolbar": "플로팅 도구 모음 표시",
+      "toolbarDesc": "웹페이지에 컴팩트한 접근성 도구 모음을 표시합니다.",
+      "toolbarPos": "도구 모음 위치",
+      "autoRepair": "안전한 복구 자동 적용",
+      "autoRepairDesc": "낮은 대비, 누락된 포커스 링 및 안전한 ARIA 누락을 자동으로 개선합니다."
+    },
+    "preview": {
+      "label": "실시간 미리보기",
+      "heading": "샘플 기사 제목",
+      "body": "접근성 높은 타이포그래피와 선명한 대비는 웹 읽기를 더 차분하고 편안하게 만들어 줍니다.",
+      "link": "강조 링크 예시",
+      "activeProfile": "활성 프로필:"
+    },
+    "ready": {
+      "title": "모든 준비가 완료되었습니다!",
+      "body": "Accessify가 활성화되었습니다. 어느 웹페이지에서나 아래 단축키를 사용할 수 있습니다.",
+      "openSettings": "전체 설정 열기",
+      "finish": "완료 및 탐색 시작"
+    }
+  },
+  "popup": {
+    "enableGloballyAria": "Accessify 전체 활성화",
+    "status": {
+      "sectionAria": "현재 웹사이트 접근성 상태",
+      "currentWebsite": "현재 웹사이트",
+      "checkingTab": "활성 탭 확인 중…",
+      "disableOnSite": "이 사이트에서 끄기",
+      "enableOnSite": "이 사이트에서 켜기",
+      "improvementsApplied": "적용된 개선 사항",
+      "scanStatus": "스캔 상태",
+      "scanning": "스캔 중…",
+      "issuesCount": "{count}개 문제",
+      "notScanned": "스캔 안 됨",
+      "restricted": "제한됨",
+      "criticalCount": "심각 {count}",
+      "seriousCount": "중요 {count}",
+      "moderateCount": "보통 {count}",
+      "viewReport": "보고서 보기",
+      "restrictedAlert": "브라우저 내부 페이지는 확장 프로그램으로 수정할 수 없습니다. 일반 웹사이트를 열어 주세요.",
+      "scanPage": "페이지 스캔",
+      "resetPage": "초기화"
+    },
+    "profile": {
+      "sectionAria": "접근성 프로필",
+      "label": "활성 접근성 프로필"
+    },
+    "quickControls": {
+      "sectionAria": "빠른 접근성 제어",
+      "heading": "빠른 제어",
+      "textSize": "글자 크기",
+      "theme": "색상 및 대비 테마",
+      "highlightLinks": "링크 강조",
+      "reduceAnimations": "애니메이션 줄이기",
+      "readingRuler": "읽기 눈금자",
+      "autoSafeRepairs": "안전한 자동 복구",
+      "readAloud": "소리 내어 읽기",
+      "stopReading": "읽기 중지",
+      "readingMode": "읽기 모드"
+    },
+    "footer": {
+      "toggleToolbar": "도구 모음 전환",
+      "showToolbar": "도구 모음 표시",
+      "fullSettings": "전체 설정",
+      "privacyNote": "로컬 우선 · 방문 기록 수집 없음"
+    }
+  },
+  "toolbar": {
+    "title": "Accessify 도구 모음",
+    "regionAria": "Accessify 접근성 도구 모음",
+    "openAria": "Accessify 접근성 도구 모음 열기",
+    "disabledSuffix": "{origin} (비활성화됨)",
+    "hide": "숨기기",
+    "hideAria": "도구 모음 숨기기",
+    "close": "닫기",
+    "closeAria": "도구 모음 패널 닫기",
+    "sections": {
+      "profilePosition": "프로필 및 위치",
+      "quickControls": "빠른 제어",
+      "pageAccessibility": "페이지 접근성"
+    },
+    "labels": {
+      "activePreset": "활성 프리셋",
+      "toolbarPosition": "도구 모음 위치",
+      "textSize": "글자 크기: {scale}%",
+      "repairsApplied": "{count}개 복구 적용됨",
+      "lastScan": "최근 스캔: {total}개 문제 발견 (심각 {critical}, 중요 {serious}).",
+      "assistedSuggestions": "보조 제안 ({count})",
+      "reviewAppliedRepairs": "적용된 복구 검토 ({count})"
+    },
+    "buttons": {
+      "highContrast": "고대비",
+      "highlightLinks": "링크 강조",
+      "reduceMotion": "모션 줄이기",
+      "readingRuler": "읽기 눈금자",
+      "readingMode": "읽기 모드",
+      "readAloud": "읽어주기",
+      "stopReading": "읽기 중지",
+      "scanPage": "페이지 스캔",
+      "scanning": "스캔 중…",
+      "applySuggestion": "제안 적용",
+      "resetPage": "페이지 초기화",
+      "enableOnSite": "사이트에서 켜기",
+      "disableOnSite": "사이트에서 끄기",
+      "fullSettings": "전체 설정",
+      "decreaseTextSize": "글자 크기 줄이기",
+      "resetTextSize": "글자 크기를 100%로 재설정",
+      "increaseTextSize": "글자 크기 키우기",
+      "undoRepair": "복구 실행 취소",
+      "quickJump": "빠른 이동"
+    },
+    "announcements": {
+      "scanComplete": "접근성 스캔이 완료되었습니다",
+      "appliedSuggestion": "제안 적용됨: {description}",
+      "pageReset": "이 페이지의 모든 Accessify 수정 사항이 초기화되었습니다",
+      "repairUndone": "접근성 복구가 취소되었습니다"
+    }
+  },
+  "options": {
+    "sidebar": {
+      "subtitle": "접근성 설정",
+      "navAria": "Accessify 설정 섹션",
+      "setupGuide": "설정 가이드 다시 열기"
+    },
+    "storageError": "저장소 오류",
+    "sections": {
+      "overview": {
+        "label": "개요",
+        "subtitle": "상태, 활성 프리셋, 플로팅 도구 모음 및 단축키"
+      },
+      "visual": {
+        "label": "시각 접근성",
+        "subtitle": "타이포그래피, 간격, 대비 테마, 색상 필터 및 강조"
+      },
+      "reading": {
+        "label": "읽기 접근성",
+        "subtitle": "텍스트 음성 변환, 읽기 눈금자, 읽기 모드 및 진행률"
+      },
+      "keyboard": {
+        "label": "키보드 탐색",
+        "subtitle": "포커스 표시, 건너뛰기 링크, 단축키 및 구조 지원"
+      },
+      "screenReader": {
+        "label": "스크린 리더 지원",
+        "subtitle": "접근성 이름, ARIA 검증, 랜드마크 및 실시간 알림"
+      },
+      "cognitive": {
+        "label": "인지 접근성",
+        "subtitle": "방해 요소 감소, 모션 축소, 읽기 집중 및 용어 설명"
+      },
+      "motor": {
+        "label": "운동 접근성",
+        "subtitle": "큰 클릭 영역, 간격 확대, 클릭 강조 및 드웰 클릭"
+      },
+      "repairs": {
+        "label": "자동 복구",
+        "subtitle": "보수적 규칙 설정, 신뢰도 기준 및 안전한 롤백"
+      },
+      "reports": {
+        "label": "접근성 보고서",
+        "subtitle": "WCAG 2.2 자동 스캔 보고서, 필터, 내보내기 및 수동 체크리스트"
+      },
+      "profiles": {
+        "label": "프로필",
+        "subtitle": "기본 및 사용자 지정 접근성 프리셋"
+      },
+      "exceptions": {
+        "label": "웹사이트 예외",
+        "subtitle": "출처별 활성화 및 사이트 전용 프리셋"
+      },
+      "privacy": {
+        "label": "개인정보 및 설정",
+        "subtitle": "로컬 우선 개인정보 보호, 내보내기/가져오기 및 데이터 관리"
+      }
+    },
+    "overview": {
+      "statusCard": "상태",
+      "activePresetLabel": "활성 프리셋:",
+      "savedReportsCard": "저장된 보고서",
+      "viewReportsLink": "접근성 보고서 보기",
+      "overridesCard": "웹사이트 예외 규칙",
+      "manageExceptionsLink": "웹사이트 예외 관리",
+      "coreControlsTitle": "핵심 확장 프로그램 제어",
+      "coreControlsDesc": "Accessify를 전역으로 제어하고 프리셋 및 플로팅 도구 모음을 설정합니다.",
+      "enableGlobally": "Accessify 전역 활성화",
+      "enableGloballyDesc": "검사 가능한 모든 웹사이트에 설정과 안전한 복구를 적용합니다.",
+      "activeProfile": "활성 접근성 프로필",
+      "activeProfileDesc": "프로필은 사용성 프리셋이며 의학적 진단이 아닙니다.",
+      "showToolbar": "플로팅 접근성 도구 모음 표시",
+      "showToolbarDesc": "웹페이지에 격리된 Shadow DOM 빠른 도구 모음을 표시합니다.",
+      "toolbarPosition": "플로팅 도구 모음 위치",
+      "shortcutsTitle": "키보드 단축키",
+      "shortcutsDesc": "브라우저의 확장 프로그램 단축키 설정에서도 변경할 수 있습니다."
+    },
+    "visual": {
+      "typographyTitle": "타이포그래피 및 간격",
+      "typographyDesc": "코드 편집기, 수식 또는 캔버스를 방해하지 않고 텍스트 가독성을 조정합니다.",
+      "fontSize": "글꼴 크기 배율",
+      "fontSizeDesc": "페이지 글꼴을 80%에서 200%까지 비례 확대합니다.",
+      "fontFamily": "글꼴 패밀리",
+      "fontFamilyDesc": "로컬 글꼴만 사용하며 외부 추적 스크립트를 불러오지 않습니다.",
+      "lineHeight": "줄 높이",
+      "letterSpacing": "자간",
+      "wordSpacing": "어간",
+      "readingWidth": "읽기 열 너비",
+      "readingWidthDesc": "0으로 두면 웹사이트 기본값을 유지하며, 55–100자 범위에서 선택할 수 있습니다.",
+      "colorTitle": "색상, 대비 및 시각 필터",
+      "colorDesc": "화면 테마, 흑백 강도 및 색각 보조 필터를 설정합니다.",
+      "colorTheme": "색상 테마",
+      "grayscale": "흑백 강도",
+      "colorFilter": "색각 필터",
+      "highlightsTitle": "인터랙티브 강조 및 배경",
+      "highlightLinks": "하이퍼링크 강조",
+      "highlightLinksDesc": "모든 링크에 고대비 밑줄과 은은한 테두리를 추가합니다.",
+      "highlightButtons": "버튼 강조",
+      "highlightButtonsDesc": "클릭 가능한 버튼과 ARIA 버튼 컨트롤을 강조합니다.",
+      "focusIndicators": "명확한 포커스 표시기",
+      "focusIndicatorsDesc": "키보드 탐색 시 고대비 이중 포커스 윤곽선을 표시합니다.",
+      "largerCursor": "큰 마우스 커서",
+      "largerCursorDesc": "웹페이지 안에서 더 크고 선명한 커서를 표시합니다.",
+      "simplifyBackground": "배경 단순화",
+      "simplifyBackgroundDesc": "주의를 분산시키는 배경 이미지와 흐림 효과를 제거합니다.",
+      "resetButton": "시각 설정 초기화",
+      "paragraphSpacing": "문단 간격 (WCAG 1.4.12)",
+      "paragraphSpacingDesc": "코드나 수식 영역을 건드리지 않고 문단, 목록 항목, 인용문 아래에 여백을 추가합니다.",
+      "forceLeftAlign": "양쪽 정렬 해제 (시작 정렬)",
+      "forceLeftAlignDesc": "본문을 읽기 시작 방향으로 정렬해 불규칙한 단어 간격을 없앱니다."
+    },
+    "reading": {
+      "defaultVoice": "브라우저 기본 음성",
+      "ttsUnavailableTitle": "Web Speech API 사용 불가",
+      "ttsUnavailableBody": "현재 브라우저는 Web Speech API를 지원하지 않습니다. 읽기 눈금자, 읽기 모드 및 글꼴 기능은 정상 작동합니다.",
+      "ttsTitle": "텍스트 음성 변환 (Web Speech API)",
+      "ttsDesc": "브라우저 음성 합성을 사용하여 선택한 텍스트나 본문을 로컬에서 읽어줍니다.",
+      "ttsEnable": "텍스트 음성 변환 제어 활성화",
+      "speechSpeed": "읽기 속도",
+      "preferredVoice": "선호 음성",
+      "highlightSentence": "현재 문장 강조",
+      "highlightParagraph": "현재 문단 강조",
+      "rulerSectionTitle": "읽기 눈금자, 모드 및 진행률",
+      "readingRuler": "읽기 눈금자",
+      "readingRulerDesc": "포인터와 포커스를 따라가는 반투명 가로 읽기 가이드를 표시합니다.",
+      "rulerHeight": "읽기 눈금자 높이",
+      "rulerOpacity": "읽기 눈금자 불투명도",
+      "readingProgress": "읽기 진행률 표시기",
+      "readingProgressDesc": "페이지 상단에 은은한 스크롤 진행 막대를 표시합니다.",
+      "autoReadingMode": "방해 없는 읽기 모드 자동 열기",
+      "autoReadingModeDesc": "항상 원클릭으로 원본 페이지로 돌아갈 수 있습니다.",
+      "lineWidth": "읽기 모드 줄 너비",
+      "ttsClickToRead": "문단 클릭 시 바로 읽기",
+      "ttsClickToReadDesc": "문단이나 제목을 클릭하면 해당 위치부터 음성으로 읽습니다 (링크·버튼·입력 제외).",
+      "rulerMode": "읽기 가이드 스타일",
+      "rulerModeDesc": "강조 띠 또는 주변을 어둡게 하는 집중 마스크를 선택하세요.",
+      "rulerModeHighlight": "강조 띠",
+      "rulerModeMask": "집중 마스크 창"
+    },
+    "keyboard": {
+      "title": "키보드 탐색 및 포커스 지원",
+      "desc": "기존 웹사이트 키보드 동작을 유지하면서 포커스 가시성과 랜드마크 이동을 강화합니다.",
+      "enhancedFocus": "향상된 포커스 표시기",
+      "enhancedFocusDesc": "포커스된 요소에 고대비 이중 윤곽선을 적용합니다.",
+      "skipToMain": "본문으로 건너뛰기 링크",
+      "skipToMainDesc": "웹사이트에 건너뛰기 링크가 없을 때 자동으로 추가합니다.",
+      "highlightFocusable": "포커스 가능 요소 강조",
+      "highlightFocusableDesc": "키보드로 접근 가능한 컨트롤에 윤곽선을 표시합니다.",
+      "shortcuts": "페이지 내 랜드마크 및 제목 단축키",
+      "shortcutsDesc": "Alt+Shift+M(본문), Alt+Shift+H(다음 제목), Alt+Shift+L(다음 랜드마크). 텍스트 입력을 방해하지 않습니다.",
+      "improveStructure": "구조가 미흡한 인터랙티브 요소 개선",
+      "improveStructureDesc": "포커스가 없는 명시적 ARIA 인터랙티브 역할에만 tabindex='0'과 Enter/Space를 보수적으로 추가합니다.",
+      "focusNotObscured": "포커스 가림 방지 (SC 2.4.11)",
+      "focusNotObscuredDesc": "고정 헤더나 푸터에 포커스 요소가 가리지 않도록 스크롤을 보정합니다.",
+      "customShortcutsTitle": "페이지 내 탐색 단축키 설정",
+      "customShortcutsDesc": "입력칸을 클릭하고 보조키(Alt, Ctrl, Meta)와 키를 누르세요. Escape로 취소합니다.",
+      "resetShortcuts": "단축키 초기화",
+      "shortcutJumpMain": "본문으로 이동",
+      "shortcutNextHeading": "다음 제목",
+      "shortcutNextLandmark": "다음 랜드마크",
+      "shortcutQuickJump": "빠른 이동 창 열기",
+      "shortcutConflict": "충돌",
+      "shortcutPressKeys": "단축키 입력…"
+    },
+    "screenReader": {
+      "policyTitle": "보수적 접근성 이름 정책",
+      "policyBody": "Accessify는 기존 유효한 이름을 덮어쓰지 않으며 파일명에서 대체 텍스트를 생성하지 않습니다. 사람의 판단이 필요한 장벽은 수동 검토로 표시합니다.",
+      "title": "스크린 리더 감지 및 지원",
+      "liveAnnouncements": "실시간 영역 알림",
+      "liveAnnouncementsDesc": "NVDA, VoiceOver, 내레이터에 도구 모음·스캔·단축키 동작을 알립니다.",
+      "safeAria": "안전한 메인 랜드마크 보강",
+      "safeAriaDesc": "누락되었고 명확한 단일 메인 컨테이너가 있을 때만 role='main'을 추가합니다.",
+      "detectMissingAlt": "누락된 이미지 대체 텍스트 감지",
+      "detectEmptyButtons": "빈 버튼 감지",
+      "detectUnlabeledControls": "레이블 없는 폼 컨트롤 감지",
+      "detectHeadingIssues": "제목 계층 구조 문제 감지",
+      "detectMissingLang": "누락된 문서 언어 감지",
+      "detectMissingLandmarks": "누락된 랜드마크 감지",
+      "detectAriaIssues": "잘못된 ARIA 사용 감지",
+      "verbosity": "안내 상세도",
+      "verbosityDesc": "스크린 리더 라이브 영역으로 전송되는 안내 수준을 조절합니다.",
+      "verbosityMinimal": "최소 (필수 및 경고만)",
+      "verbosityStandard": "표준 (균형)",
+      "verbosityDetailed": "상세 (전체 맥락)",
+      "accNameInspector": "접근성 이름 검사기 팝오버",
+      "accNameInspectorDesc": "포커스되거나 가리킨 요소의 AccName 계산 우선순위를 표시합니다 (Esc로 숨김)."
+    },
+    "cognitive": {
+      "policyTitle": "원본 콘텐츠 항상 보존",
+      "policyBody": "Accessify는 법률·금융·의료 정보를 임의로 수정하지 않습니다. 읽기 보기와 용어 설명은 원문과 함께 제공됩니다.",
+      "title": "인지 및 집중 접근성",
+      "reduceAnimations": "애니메이션 및 모션 줄이기",
+      "reduceAnimationsDesc": "CSS 애니메이션과 부드러운 스크롤 전환을 일시 중지합니다.",
+      "reduceDistractions": "시각적 방해 요소 줄이기",
+      "reduceDistractionsDesc": "사이드바 및 홍보 영역을 부드럽게 흐리고 마우스를 올리면 표시합니다.",
+      "hideDecorative": "장식용 비시맨틱 요소 숨기기",
+      "highlightImportant": "중요 콘텐츠 강조",
+      "highlightImportantDesc": "본문의 주요 제목과 인용문을 강조합니다.",
+      "readingFocus": "읽기 집중 모드",
+      "readingFocusDesc": "문단에 포커스할 때 주변 문단을 부드럽게 어둡게 처리합니다.",
+      "breakLongText": "긴 글 가독성 분할",
+      "breakLongTextDesc": "긴 문단 사이에 여유 있는 간격과 은은한 구분선을 추가합니다.",
+      "terminologyHelper": "로컬 쉬운 용어 설명",
+      "terminologyHelperDesc": "읽기 모드 내에서 전문 용어의 쉬운 설명을 오프라인으로 표시합니다.",
+      "simplifiedReading": "기본값으로 간소화 읽기 모드 사용"
+    },
+    "motor": {
+      "limitationsTitle": "브라우저 및 운영체제 제한 사항",
+      "limitationsBody": "확장 프로그램은 웹페이지 내 클릭 영역 확대, 간격 추가, 대상 강조 및 드웰 클릭을 지원하지만 OS 포인터 속도나 크로스 오리진 iframe은 제어할 수 없습니다.",
+      "title": "운동 및 포인터 지원",
+      "largerTargets": "더 큰 인터랙티브 대상",
+      "largerTargetsDesc": "버튼, 링크 및 폼 요소의 최소 클릭 크기를 키웁니다.",
+      "minTargetSize": "최소 대상 크기",
+      "increasedSpacing": "컨트롤 간 여백 증가",
+      "increasedSpacingDesc": "인접한 인터랙티브 요소 사이에 외부 여백을 추가합니다.",
+      "clickHighlight": "클릭 대상 강조",
+      "clickHighlightDesc": "호버 중인 요소 주위에 선명한 점선 테두리를 표시합니다.",
+      "dwellClick": "드웰 클릭 지원",
+      "dwellClickDesc": "컨트롤 위에 커서를 일정 시간 유지하면 자동으로 클릭합니다.",
+      "dwellDelay": "드웰 클릭 지연 시간",
+      "pointerAssistance": "포인터 호버 지원",
+      "extendedTiming": "상호작용 시간 연장 힌트",
+      "extendedTimingDesc": "페이지가 허용하는 경우 일시 알림을 더 오래 접근 가능하게 유지합니다."
+    },
+    "repairs": {
+      "ownershipTitle": "안전하고 검증된 복원 가능한 복구",
+      "ownershipBody": "모든 자동 복구는 원본 DOM 상태를 기록하고 적용 직후 검증합니다. 실패 시 자동 롤백되며 웹사이트의 이후 변경 사항은 덮어쓰지 않습니다.",
+      "policyTitle": "복구 엔진 정책",
+      "enableEngine": "자동 복구 엔진 활성화",
+      "enableEngineDesc": "MutationObserver 배치로 동적 DOM 변경 사항을 점진적으로 검사합니다.",
+      "autoApply": "높은 신뢰도의 안전한 복구 자동 적용",
+      "autoApplyDesc": "끄면 자동 복구 후보가 수동 검토 대기열로 이동합니다.",
+      "showAssisted": "도구 모음에 보조 제안 표시",
+      "showAssistedDesc": "사용자 승인이 필요한 중간 신뢰도 개선 제안을 표시합니다.",
+      "minConfidence": "최소 자동 복구 신뢰도 기준",
+      "minConfidenceDesc": "이 점수 이상인 안전한 복구만 자동으로 적용됩니다.",
+      "rulesTitle": "개별 복구 규칙 (기본 11개 규칙)",
+      "rulesDesc": "각 보수적 접근성 규칙을 독립적으로 켜거나 끌 수 있습니다.",
+      "wcagBadge": "WCAG {wcag}",
+      "rules": {
+        "missing-image-alt": {
+          "name": "누락된 이미지 대체 텍스트",
+          "summary": "장식용 아이콘에 alt=\"\"를 지정하고 콘텐츠 이미지는 수동 입력 대상으로 표시합니다."
+        },
+        "empty-button": {
+          "name": "빈 버튼 감지",
+          "summary": "명확한 툴팁이나 아이콘 정보가 있을 때만 aria-label을 추가합니다."
+        },
+        "missing-form-label": {
+          "name": "누락된 폼 컨트롤 레이블",
+          "summary": "기존 레이블이 없을 때만 플레이스홀더나 인접 텍스트에서 보수적으로 보완합니다."
+        },
+        "low-contrast": {
+          "name": "낮은 텍스트 색상 대비",
+          "summary": "단색 배경에서 색조를 유지하며 WCAG AA 기준을 만족하도록 최소 조정합니다."
+        },
+        "missing-focus-indicator": {
+          "name": "누락된 포커스 표시기",
+          "summary": "포커스 윤곽선을 숨긴 컨트롤에 복원 가능한 고가시성 윤곽선을 복원합니다."
+        },
+        "inadequate-text-size": {
+          "name": "작은 텍스트 크기 보정",
+          "summary": "코드와 수식을 제외하고 12px 미만의 본문을 14px로 보정합니다."
+        },
+        "missing-document-lang": {
+          "name": "누락된 문서 언어",
+          "summary": "명시적 메타데이터에서 <html lang>을 설정하거나 보조 모드에서 제안합니다."
+        },
+        "heading-hierarchy": {
+          "name": "제목 계층 구조 감지",
+          "summary": "HTML 태그를 훼손하지 않고 <h1> 누락 및 단계 건너뜀을 감지합니다."
+        },
+        "unclear-interactive-element": {
+          "name": "인터랙티브 요소 키보드 접근",
+          "summary": "키보드 접근이 없는 명시적 ARIA 역할에 tabindex=\"0\"과 Enter/Space를 추가합니다."
+        },
+        "reduced-motion": {
+          "name": "모션 줄이기 개선",
+          "summary": "무한 CSS 애니메이션 및 <marquee> 요소를 복원 가능하게 일시 중지합니다."
+        },
+        "target-size-minimum": {
+          "name": "최소 터치/클릭 크기 (보조)",
+          "summary": "24×24px 미만 독립 컨트롤에 선택적 최소 크기 확장을 제안합니다 (문장 내 링크 제외)."
+        }
+      }
+    },
+    "reports": {
+      "disclaimerTitle": "자동 스캔 범위 및 WCAG 안내",
+      "disclaimerBody": "자동 검사는 WCAG 2.2 기준에 맞춘 일반적 장벽을 감지하지만 모든 인간적 사용성 요구를 검증할 수 없으며 공식 인증이 아닙니다.",
+      "emptyTitle": "아직 스캔 보고서가 없습니다",
+      "emptyBody": "웹사이트를 열고 팝업 또는 플로팅 도구 모음에서 '페이지 스캔'을 클릭해 로컬 axe-core + WCAG 2.2 보고서를 생성하세요.",
+      "storedTitle": "저장된 로컬 스캔 보고서 ({count})",
+      "storedDesc": "스캔한 사이트 출처를 선택해 발견된 문제와 수동 점검 항목을 확인하세요.",
+      "exportJson": "JSON 내보내기",
+      "exportMarkdown": "Markdown 내보내기",
+      "clearReports": "보고서 지우기",
+      "scannedOrigin": "스캔된 출처",
+      "originOption": "{origin} ({count}개 문제)",
+      "filterSeverity": "심각도별 필터",
+      "allSeverities": "모든 심각도",
+      "filterRepairability": "복구 유형별 필터",
+      "allCategories": "모든 유형",
+      "totalDetected": "총 발견",
+      "appliedRepairs": "적용된 복구",
+      "unresolved": "미해결",
+      "scanDuration": "스캔 시간",
+      "boundariesTitle": "감지된 검사 제한",
+      "detectedIssuesAria": "발견된 접근성 문제",
+      "detectedIssuesTitle": "발견된 문제 ({count})",
+      "noMatchingIssues": "선택한 필터와 일치하는 문제가 없습니다.",
+      "manualChecklistTitle": "수동 검증 체크리스트",
+      "manualChecklistDesc": "철저한 WCAG 2.2 검토를 위해 자동 스캔과 함께 확인해야 할 수동 항목입니다.",
+      "needsReview": "검토 필요",
+      "passedChecks": "통과한 검사",
+      "clearConfirmTitle": "저장된 모든 검사 보고서를 지우시겠습니까?",
+      "clearConfirmBody": "이 브라우저에 로컬 저장된 모든 접근성 보고서가 삭제됩니다. 설정과 프로필은 유지됩니다.",
+      "tabsAria": "보고서 항목 탭",
+      "tabViolations": "확인된 위반 ({count})",
+      "tabNeedsReview": "검토 필요 ({count})",
+      "tabManual": "수동 점검표 ({count})",
+      "noNeedsReview": "이번 검사에서 추가 검토가 필요한 항목이 없습니다.",
+      "highlightSuccess": "열린 탭에서 \"{selector}\" 요소를 강조 표시했습니다.",
+      "highlightNotFound": "해당 출처의 열린 탭에서 요소를 찾을 수 없습니다."
+    },
+    "profiles": {
+      "intro": "프로필은 사용성 프리셋입니다(의학적 진단 아님). 현재 구성을 저장하거나 기본 프로필을 맞춤 설정하세요.",
+      "createButton": "사용자 지정 프로필 만들기",
+      "editDialogTitle": "프로필 편집: {name}",
+      "createDialogTitle": "사용자 지정 프로필 만들기",
+      "dialogDesc": "프리셋 이름, 설명 및 저장된 설정 스냅샷을 편집합니다.",
+      "nameLabel": "프로필 이름",
+      "namePlaceholder": "예: 야간 읽기",
+      "descLabel": "설명",
+      "descPlaceholder": "이 프리셋을 사용하는 상황을 설명하세요…",
+      "defaultCustomDesc": "현재 설정에서 저장된 사용자 지정 접근성 프리셋입니다.",
+      "overwriteSwitch": "현재 활성 설정으로 이 프리셋 덮어쓰기",
+      "saveButton": "프로필 저장",
+      "nameRequired": "프로필 이름은 필수입니다.",
+      "saveFailed": "프로필을 저장할 수 없습니다.",
+      "importButton": "프로필 JSON 가져오기",
+      "exportedSingleMsg": "\"{name}\" 프로필을 내보냈습니다 (웹사이트 출처 제외).",
+      "importedSingleMsg": "사용자 지정 프로필 \"{name}\"을(를) 가져왔습니다.",
+      "importFailed": "프로필 JSON을 가져올 수 없습니다."
+    },
+    "exceptions": {
+      "privacyTitle": "개인정보 보호를 위한 출처 전용 저장",
+      "privacyBody": "웹사이트 설정은 출처(예: https://example.com) 단위로만 저장되며 경로와 쿼리 문자열은 자동 제거됩니다.",
+      "addTitle": "웹사이트 예외 또는 사이트 전용 프로필 추가",
+      "originLabel": "웹사이트 출처",
+      "originPlaceholder": "https://example.com",
+      "originInvalid": "유효한 도메인 또는 출처를 입력하세요 (예: https://example.com).",
+      "siteProfileLabel": "사이트 전용 프로필 (선택)",
+      "useGlobalProfile": "전역 활성 프로필 사용",
+      "enableOnSite": "이 웹사이트에서 Accessify 활성화",
+      "enableOnSiteDesc": "끄면 이 출처에서 Accessify가 완전히 비활성화됩니다.",
+      "saveRule": "웹사이트 규칙 저장",
+      "configuredTitle": "구성된 웹사이트 설정 ({count})",
+      "empty": "설정된 웹사이트 예외가 없습니다. 전역 설정이 모든 사이트에 적용됩니다.",
+      "profileBadge": "프로필: {name}",
+      "disabledRulesBadge": "{count}개 규칙 비활성화",
+      "disabledRulesSummary": "이 사이트에서 비활성화할 복구 규칙 ({count})"
+    },
+    "privacy": {
+      "languageTitle": "표시 언어",
+      "languageDesc": "Accessify 팝업, 설정, 온보딩 및 플로팅 도구 모음의 표시 언어를 선택합니다.",
+      "guaranteesTitle": "개인정보 보호 설계 보장",
+      "guaranteesDesc": "Accessify는 계정이나 백엔드 없이 브라우저에서 100% 로컬로 작동합니다.",
+      "bullet1": "방문 기록 수집 및 분석/원격 측정이 전혀 없습니다.",
+      "bullet2": "페이지 내용이나 폼 입력 값이 네트워크로 전송되지 않습니다.",
+      "bullet3": "웹사이트 예외는 출처만 저장합니다(경로·쿼리·토큰 제외).",
+      "bullet4": "권한은 최소 권한 원칙을 따릅니다: storage 및 activeTab.",
+      "bullet5": "설정 스키마 버전: v{version}.",
+      "reportStorageTitle": "로컬 보고서 저장",
+      "storeLocally": "접근성 스캔 보고서 로컬 저장",
+      "storeLocallyDesc": "최근 스캔 요약을 기기에 캐시하여 보고서 탭에서 확인할 수 있습니다.",
+      "maxReports": "최대 저장 보고서 수",
+      "sitesCount": "{count}개 사이트",
+      "backupTitle": "백업, 복원 및 초기화",
+      "exportJson": "설정 JSON 내보내기",
+      "importJson": "설정 JSON 가져오기",
+      "resetDefaults": "기본 설정으로 재설정",
+      "deleteAllData": "모든 로컬 데이터 삭제",
+      "exportedMsg": "설정 JSON을 내보냈습니다(환경설정 및 출처 규칙만 포함).",
+      "importedMsg": "설정을 가져왔습니다(프로필 {profilesCount}개, 사이트 설정 {sitesCount}개).",
+      "invalidImport": "잘못된 가져오기 파일: {reason}",
+      "invalidImportGeneric": "잘못된 가져오기 파일입니다.",
+      "resetMsg": "모든 설정이 기본값으로 재설정되었습니다.",
+      "clearedMsg": "모든 로컬 설정, 사용자 지정 프로필, 예외 및 보고서가 삭제되었습니다.",
+      "confirmResetTitle": "모든 설정을 기본값으로 초기화하시겠습니까?",
+      "confirmResetBody": "시각, 읽기, 키보드 및 복구 설정이 기본값으로 돌아갑니다. 저장된 프로필과 웹사이트 규칙은 유지됩니다.",
+      "confirmDeleteTitle": "모든 로컬 Accessify 데이터를 삭제하시겠습니까?",
+      "confirmDeleteBody": "이 브라우저에서 모든 설정, 사용자 지정 프로필, 웹사이트 예외 및 로컬 검사 보고서가 영구 삭제됩니다.",
+      "importTooLarge": "가져오기 파일이 너무 큽니다(최대 1 MB).",
+      "inspectorTitle": "로컬 데이터 및 권한 검사기",
+      "inspectorDesc": "기기 내 저장소 사용량과 부여된 브라우저 권한을 직접 확인합니다.",
+      "inspectorRefresh": "새로고침",
+      "storageBytes": "로컬 저장소 사용량",
+      "storedRecords": "저장된 항목",
+      "storedRecordsValue": "프로필 {profiles} · 사이트 {sites} · 보고서 {reports}",
+      "historyEntries": "저장된 방문 기록",
+      "grantedPermissions": "부여된 권한",
+      "permissionsExplainer": "Accessify는 \"storage\"(로컬 설정 저장)와 \"activeTab\"(사용자 요청 시 검사) 권한만 사용하며 외부 서버나 추적이 없습니다."
+    }
+  }
+}

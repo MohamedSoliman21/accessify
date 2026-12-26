@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Accessify — Universelle Web-Barrierefreiheit",
+    "description": "Extension full name"
+  },
+  "extShortName": {
+    "message": "Accessify",
+    "description": "Extension short name"
+  },
+  "extDescription": {
+    "message": "Lokaler, datenschutzfreundlicher Web-Barrierefreiheits-Assistent mit sicheren rücknehmbaren Verbesserungen, Lese- & Sehhilfen, Tastaturhilfen und WCAG-2.2-Scan.",
+    "description": "Extension description"
+  },
+  "cmdToggleToolbar": {
+    "message": "Schwebende Accessify-Symbolleiste ein- oder ausblenden"
+  },
+  "cmdToggleExtension": {
+    "message": "Accessify auf der aktuellen Website aktivieren oder deaktivieren"
+  },
+  "cmdRunScan": {
+    "message": "Barrierefreiheits-Scan auf der aktuellen Seite ausführen"
+  },
+  "cmdToggleTts": {
+    "message": "Vorlesefunktion starten oder stoppen"
+  }
+}
