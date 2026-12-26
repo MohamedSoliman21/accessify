@@ -8,7 +8,7 @@
     "description": "Extension short name"
   },
   "extDescription": {
-    "message": "Local-first, privacy-respecting web accessibility assistant with safe reversible improvements, visual & reading tools, keyboard helpers, and WCAG 2.2 scanning.",
+    "message": "Privacy-first web accessibility assistant with visual & reading tools, keyboard helpers, reversible fixes, and WCAG 2.2 scans.",
     "description": "Extension description"
   },
   "cmdToggleToolbar": {

@@ -8,7 +8,7 @@
     "description": "Extension short name"
   },
   "extDescription": {
-    "message": "مساعد إتاحة ويب محلي يحترم الخصوصية مع تحسينات آمنة وقابلة للتراجع، وأدوات بصرية وقرائية، ومساعدات لوحة المفاتيح، وفحص WCAG 2.2.",
+    "message": "مساعد إتاحة ويب محلي يحترم الخصوصية: أدوات بصرية وقرائية، دعم لوحة المفاتيح، تحسينات قابلة للتراجع، وفحص WCAG 2.2.",
     "description": "Extension description"
   },
   "cmdToggleToolbar": {

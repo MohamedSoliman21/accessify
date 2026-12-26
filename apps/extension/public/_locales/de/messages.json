@@ -8,7 +8,7 @@
     "description": "Extension short name"
   },
   "extDescription": {
-    "message": "Lokaler, datenschutzfreundlicher Web-Barrierefreiheits-Assistent mit sicheren rücknehmbaren Verbesserungen, Lese- & Sehhilfen, Tastaturhilfen und WCAG-2.2-Scan.",
+    "message": "Lokaler, privater Barrierefreiheits-Assistent mit Seh- & Lesehilfen, Tastaturhilfen, sicheren Korrekturen & WCAG-2.2-Scan.",
     "description": "Extension description"
   },
   "cmdToggleToolbar": {

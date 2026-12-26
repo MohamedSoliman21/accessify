@@ -8,7 +8,7 @@
     "description": "Extension short name"
   },
   "extDescription": {
-    "message": "सुरक्षित व वापस लेने योग्य सुधार, दृश्य व पठन उपकरण, कीबोर्ड सहायता और WCAG 2.2 स्कैनिंग के साथ पूर्णतः स्थानीय वेब सुगम्यता सहायक।",
+    "message": "निजता-केंद्रित वेब सुगम्यता सहायक: दृश्य व पठन उपकरण, कीबोर्ड सहायता, सुरक्षित सुधार और WCAG 2.2 स्कैन।",
     "description": "Extension description"
   },
   "cmdToggleToolbar": {

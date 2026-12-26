@@ -8,7 +8,7 @@
     "description": "Extension short name"
   },
   "extDescription": {
-    "message": "Asistente de accesibilidad web local y privado con mejoras seguras reversibles, herramientas visuales y de lectura, ayuda de teclado y análisis WCAG 2.2.",
+    "message": "Asistente local y privado de accesibilidad web con herramientas visuales y de lectura, ayuda de teclado y análisis WCAG 2.2.",
     "description": "Extension description"
   },
   "cmdToggleToolbar": {

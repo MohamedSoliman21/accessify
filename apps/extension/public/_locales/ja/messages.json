@@ -8,7 +8,7 @@
     "description": "Extension short name"
   },
   "extDescription": {
-    "message": "ローカル動作でプライバシーに配慮した Web アクセシビリティ支援。安全な復元可能改善、視覚・読書ツール、キーボード補助、WCAG 2.2 スキャンを搭載。",
+    "message": "ローカル動作でプライバシー重視のWebアクセシビリティ支援。視覚・読書ツール、キーボード補助、安全な改善、WCAG 2.2スキャン。",
     "description": "Extension description"
   },
   "cmdToggleToolbar": {
